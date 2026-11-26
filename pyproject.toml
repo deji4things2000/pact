@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "secure-robot-navigation"
+version = "0.1.0"
+description = "Simulation and research framework for secure Ackermann robot navigation"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+  "numpy>=1.26",
+  "scipy>=1.11",
+  "pandas>=2.1",
+  "pyarrow>=14",
+  "matplotlib>=3.8",
+  "pyyaml>=6",
+]
+
+[project.optional-dependencies]
+ml = ["torch", "scikit-learn", "xgboost"]
+planning = ["casadi"]
+tracking = ["mlflow", "optuna"]
+dev = ["pytest>=8,<9", "pytest-cov", "ruff"]
+
+[project.scripts]
+secure-robot = "secure_robot_navigation.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+addopts = "-q"
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"

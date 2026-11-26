@@ -1,0 +1,13 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name":"Simulate seed 42",
+      "type":"debugpy",
+      "request":"launch",
+      "module":"secure_robot_navigation.cli",
+      "args":["simulate","--config","configs/experiment.yaml","--seed","42"],
+      "cwd":"${workspaceFolder}"
+    }
+  ]
+}

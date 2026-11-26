@@ -1,0 +1,9 @@
+wheelbase_m: 0.26
+dt_s: 0.05
+max_steering_rad: 0.5235987756
+max_steering_rate_rad_s: 1.0
+max_speed_m_s: 1.0
+max_accel_m_s2: 1.0
+max_braking_m_s2: 2.0
+length_m: 0.42
+width_m: 0.30

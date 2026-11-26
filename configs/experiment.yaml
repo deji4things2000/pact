@@ -1,0 +1,8 @@
+seed: 42
+episodes: 20
+episode_duration_s: 20.0
+goal_tolerance_m: 0.20
+output_dir: results
+vehicle: configs/vehicle.yaml
+sensors: configs/sensors.yaml
+attacks: configs/attacks.yaml

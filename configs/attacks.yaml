@@ -1,0 +1,12 @@
+gnss_spoof:
+  enabled: true
+  target: gnss
+  start_s: 2.0
+  duration_s: 3.0
+  magnitude_m: 1.0
+sensor_replay:
+  enabled: false
+  target: gnss
+steering_command:
+  enabled: false
+  target: steering

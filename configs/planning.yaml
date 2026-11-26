@@ -1,0 +1,6 @@
+hybrid_astar:
+  heading_bins: 72
+  step_m: 0.5
+mpc:
+  horizon: 15
+  dt_s: 0.05
