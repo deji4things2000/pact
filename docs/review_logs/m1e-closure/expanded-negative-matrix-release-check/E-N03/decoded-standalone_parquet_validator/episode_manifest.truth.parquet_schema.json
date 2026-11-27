@@ -1,0 +1,116 @@
+{
+  "fields": [
+    {
+      "metadata": {},
+      "name": "episode_id",
+      "nullable": true,
+      "type": "string"
+    },
+    {
+      "metadata": {},
+      "name": "scenario_group",
+      "nullable": true,
+      "type": "string"
+    },
+    {
+      "metadata": {},
+      "name": "config_fingerprint",
+      "nullable": true,
+      "type": "string"
+    },
+    {
+      "metadata": {},
+      "name": "tick",
+      "nullable": true,
+      "type": "int64"
+    },
+    {
+      "metadata": {},
+      "name": "scheduled",
+      "nullable": true,
+      "type": "bool"
+    },
+    {
+      "metadata": {},
+      "name": "channel_sequence",
+      "nullable": true,
+      "type": "int64"
+    },
+    {
+      "metadata": {},
+      "name": "freshness_age_s",
+      "nullable": true,
+      "type": "double"
+    },
+    {
+      "metadata": {},
+      "name": "timestamp_s",
+      "nullable": true,
+      "type": "double"
+    },
+    {
+      "metadata": {},
+      "name": "physical_time_s",
+      "nullable": true,
+      "type": "double"
+    },
+    {
+      "metadata": {},
+      "name": "dt_s",
+      "nullable": true,
+      "type": "double"
+    },
+    {
+      "metadata": {},
+      "name": "x_m",
+      "nullable": true,
+      "type": "double"
+    },
+    {
+      "metadata": {},
+      "name": "y_m",
+      "nullable": true,
+      "type": "double"
+    },
+    {
+      "metadata": {},
+      "name": "psi_rad",
+      "nullable": true,
+      "type": "double"
+    },
+    {
+      "metadata": {},
+      "name": "speed_m_s",
+      "nullable": true,
+      "type": "double"
+    },
+    {
+      "metadata": {},
+      "name": "actual_steering_rad",
+      "nullable": true,
+      "type": "double"
+    },
+    {
+      "metadata": {},
+      "name": "target_accel_m_s2",
+      "nullable": true,
+      "type": "double"
+    },
+    {
+      "metadata": {},
+      "name": "realized_accel_m_s2",
+      "nullable": true,
+      "type": "double"
+    },
+    {
+      "metadata": {},
+      "name": "terminal_reason",
+      "nullable": true,
+      "type": "string"
+    }
+  ],
+  "schema": "episode_id: string\nscenario_group: string\nconfig_fingerprint: string\ntick: int64\nscheduled: bool\nchannel_sequence: int64\nfreshness_age_s: double\ntimestamp_s: double\nphysical_time_s: double\ndt_s: double\nx_m: double\ny_m: double\npsi_rad: double\nspeed_m_s: double\nactual_steering_rad: double\ntarget_accel_m_s2: double\nrealized_accel_m_s2: double\nterminal_reason: string\n-- schema metadata --\npandas: '{\"index_columns\": [], \"column_indexes\": [], \"columns\": [{\"name\":' + 2309",
+  "schema_metadata": {
+    "pandas": "{\"index_columns\": [], \"column_indexes\": [], \"columns\": [{\"name\": \"episode_id\", \"field_name\": \"episode_id\", \"pandas_type\": \"unicode\", \"numpy_type\": \"object\", \"metadata\": null}, {\"name\": \"scenario_group\", \"field_name\": \"scenario_group\", \"pandas_type\": \"unicode\", \"numpy_type\": \"object\", \"metadata\": null}, {\"name\": \"config_fingerprint\", \"field_name\": \"config_fingerprint\", \"pandas_type\": \"unicode\", \"numpy_type\": \"object\", \"metadata\": null}, {\"name\": \"tick\", \"field_name\": \"tick\", \"pandas_type\": \"int64\", \"numpy_type\": \"Int64\", \"metadata\": null}, {\"name\": \"scheduled\", \"field_name\": \"scheduled\", \"pandas_type\": \"bool\", \"numpy_type\": \"bool\", \"metadata\": null}, {\"name\": \"channel_sequence\", \"field_name\": \"channel_sequence\", \"pandas_type\": \"int64\", \"numpy_type\": \"Int64\", \"metadata\": null}, {\"name\": \"freshness_age_s\", \"field_name\": \"freshness_age_s\", \"pandas_type\": \"float64\", \"numpy_type\": \"float64\", \"metadata\": null}, {\"name\": \"timestamp_s\", \"field_name\": \"timestamp_s\", \"pandas_type\": \"float64\", \"numpy_type\": \"float64\", \"metadata\": null}, {\"name\": \"physical_time_s\", \"field_name\": \"physical_time_s\", \"pandas_type\": \"float64\", \"numpy_type\": \"float64\", \"metadata\": null}, {\"name\": \"dt_s\", \"field_name\": \"dt_s\", \"pandas_type\": \"float64\", \"numpy_type\": \"float64\", \"metadata\": null}, {\"name\": \"x_m\", \"field_name\": \"x_m\", \"pandas_type\": \"float64\", \"numpy_type\": \"float64\", \"metadata\": null}, {\"name\": \"y_m\", \"field_name\": \"y_m\", \"pandas_type\": \"float64\", \"numpy_type\": \"float64\", \"metadata\": null}, {\"name\": \"psi_rad\", \"field_name\": \"psi_rad\", \"pandas_type\": \"float64\", \"numpy_type\": \"float64\", \"metadata\": null}, {\"name\": \"speed_m_s\", \"field_name\": \"speed_m_s\", \"pandas_type\": \"float64\", \"numpy_type\": \"float64\", \"metadata\": null}, {\"name\": \"actual_steering_rad\", \"field_name\": \"actual_steering_rad\", \"pandas_type\": \"float64\", \"numpy_type\": \"float64\", \"metadata\": null}, {\"name\": \"target_accel_m_s2\", \"field_name\": \"target_accel_m_s2\", \"pandas_type\": \"float64\", \"numpy_type\": \"float64\", \"metadata\": null}, {\"name\": \"realized_accel_m_s2\", \"field_name\": \"realized_accel_m_s2\", \"pandas_type\": \"float64\", \"numpy_type\": \"float64\", \"metadata\": null}, {\"name\": \"terminal_reason\", \"field_name\": \"terminal_reason\", \"pandas_type\": \"unicode\", \"numpy_type\": \"object\", \"metadata\": null}], \"attributes\": {}, \"creator\": {\"library\": \"pyarrow\", \"version\": \"22.0.0\"}, \"pandas_version\": \"2.1.3\"}"
+  }
+}

@@ -1,0 +1,372 @@
+{
+  "fields": [
+    {
+      "metadata": {},
+      "name": "episode_id",
+      "nullable": true,
+      "type": "string"
+    },
+    {
+      "metadata": {},
+      "name": "tick",
+      "nullable": true,
+      "type": "int64"
+    },
+    {
+      "metadata": {},
+      "name": "decision_time_s",
+      "nullable": true,
+      "type": "double"
+    },
+    {
+      "metadata": {},
+      "name": "gnss_valid",
+      "nullable": true,
+      "type": "bool"
+    },
+    {
+      "metadata": {},
+      "name": "gnss_fresh",
+      "nullable": true,
+      "type": "bool"
+    },
+    {
+      "metadata": {},
+      "name": "gnss_sequence",
+      "nullable": true,
+      "type": "int64"
+    },
+    {
+      "metadata": {},
+      "name": "gnss_received_sequence",
+      "nullable": true,
+      "type": "int64"
+    },
+    {
+      "metadata": {},
+      "name": "gnss_measurement_time_s",
+      "nullable": true,
+      "type": "double"
+    },
+    {
+      "metadata": {},
+      "name": "gnss_arrival_time_s",
+      "nullable": true,
+      "type": "double"
+    },
+    {
+      "metadata": {},
+      "name": "gnss_decision_time_s",
+      "nullable": true,
+      "type": "double"
+    },
+    {
+      "metadata": {},
+      "name": "gnss_age_s",
+      "nullable": true,
+      "type": "double"
+    },
+    {
+      "metadata": {},
+      "name": "gnss_stale",
+      "nullable": true,
+      "type": "bool"
+    },
+    {
+      "metadata": {},
+      "name": "gnss_status",
+      "nullable": true,
+      "type": "string"
+    },
+    {
+      "metadata": {},
+      "name": "gnss_x_m",
+      "nullable": true,
+      "type": "double"
+    },
+    {
+      "metadata": {},
+      "name": "gnss_y_m",
+      "nullable": true,
+      "type": "double"
+    },
+    {
+      "metadata": {},
+      "name": "imu_valid",
+      "nullable": true,
+      "type": "bool"
+    },
+    {
+      "metadata": {},
+      "name": "imu_fresh",
+      "nullable": true,
+      "type": "bool"
+    },
+    {
+      "metadata": {},
+      "name": "imu_sequence",
+      "nullable": true,
+      "type": "int64"
+    },
+    {
+      "metadata": {},
+      "name": "imu_received_sequence",
+      "nullable": true,
+      "type": "int64"
+    },
+    {
+      "metadata": {},
+      "name": "imu_measurement_time_s",
+      "nullable": true,
+      "type": "double"
+    },
+    {
+      "metadata": {},
+      "name": "imu_arrival_time_s",
+      "nullable": true,
+      "type": "double"
+    },
+    {
+      "metadata": {},
+      "name": "imu_decision_time_s",
+      "nullable": true,
+      "type": "double"
+    },
+    {
+      "metadata": {},
+      "name": "imu_age_s",
+      "nullable": true,
+      "type": "double"
+    },
+    {
+      "metadata": {},
+      "name": "imu_stale",
+      "nullable": true,
+      "type": "bool"
+    },
+    {
+      "metadata": {},
+      "name": "imu_status",
+      "nullable": true,
+      "type": "string"
+    },
+    {
+      "metadata": {},
+      "name": "imu_yaw_rate_rad_s",
+      "nullable": true,
+      "type": "double"
+    },
+    {
+      "metadata": {},
+      "name": "imu_accel_m_s2",
+      "nullable": true,
+      "type": "double"
+    },
+    {
+      "metadata": {},
+      "name": "odometry_valid",
+      "nullable": true,
+      "type": "bool"
+    },
+    {
+      "metadata": {},
+      "name": "odometry_fresh",
+      "nullable": true,
+      "type": "bool"
+    },
+    {
+      "metadata": {},
+      "name": "odometry_sequence",
+      "nullable": true,
+      "type": "int64"
+    },
+    {
+      "metadata": {},
+      "name": "odometry_received_sequence",
+      "nullable": true,
+      "type": "int64"
+    },
+    {
+      "metadata": {},
+      "name": "odometry_measurement_time_s",
+      "nullable": true,
+      "type": "double"
+    },
+    {
+      "metadata": {},
+      "name": "odometry_arrival_time_s",
+      "nullable": true,
+      "type": "double"
+    },
+    {
+      "metadata": {},
+      "name": "odometry_decision_time_s",
+      "nullable": true,
+      "type": "double"
+    },
+    {
+      "metadata": {},
+      "name": "odometry_age_s",
+      "nullable": true,
+      "type": "double"
+    },
+    {
+      "metadata": {},
+      "name": "odometry_stale",
+      "nullable": true,
+      "type": "bool"
+    },
+    {
+      "metadata": {},
+      "name": "odometry_status",
+      "nullable": true,
+      "type": "string"
+    },
+    {
+      "metadata": {},
+      "name": "wheel_speed_m_s",
+      "nullable": true,
+      "type": "double"
+    },
+    {
+      "metadata": {},
+      "name": "wheel_distance_m",
+      "nullable": true,
+      "type": "double"
+    },
+    {
+      "metadata": {},
+      "name": "lidar_valid",
+      "nullable": true,
+      "type": "bool"
+    },
+    {
+      "metadata": {},
+      "name": "lidar_fresh",
+      "nullable": true,
+      "type": "bool"
+    },
+    {
+      "metadata": {},
+      "name": "lidar_sequence",
+      "nullable": true,
+      "type": "int64"
+    },
+    {
+      "metadata": {},
+      "name": "lidar_received_sequence",
+      "nullable": true,
+      "type": "int64"
+    },
+    {
+      "metadata": {},
+      "name": "lidar_measurement_time_s",
+      "nullable": true,
+      "type": "double"
+    },
+    {
+      "metadata": {},
+      "name": "lidar_arrival_time_s",
+      "nullable": true,
+      "type": "double"
+    },
+    {
+      "metadata": {},
+      "name": "lidar_decision_time_s",
+      "nullable": true,
+      "type": "double"
+    },
+    {
+      "metadata": {},
+      "name": "lidar_age_s",
+      "nullable": true,
+      "type": "double"
+    },
+    {
+      "metadata": {},
+      "name": "lidar_stale",
+      "nullable": true,
+      "type": "bool"
+    },
+    {
+      "metadata": {},
+      "name": "lidar_status",
+      "nullable": true,
+      "type": "string"
+    },
+    {
+      "metadata": {},
+      "name": "lidar_ranges",
+      "nullable": true,
+      "type": "string"
+    },
+    {
+      "metadata": {},
+      "name": "steering_feedback_valid",
+      "nullable": true,
+      "type": "bool"
+    },
+    {
+      "metadata": {},
+      "name": "steering_feedback_fresh",
+      "nullable": true,
+      "type": "bool"
+    },
+    {
+      "metadata": {},
+      "name": "steering_feedback_sequence",
+      "nullable": true,
+      "type": "int64"
+    },
+    {
+      "metadata": {},
+      "name": "steering_feedback_received_sequence",
+      "nullable": true,
+      "type": "int64"
+    },
+    {
+      "metadata": {},
+      "name": "steering_feedback_measurement_time_s",
+      "nullable": true,
+      "type": "double"
+    },
+    {
+      "metadata": {},
+      "name": "steering_feedback_arrival_time_s",
+      "nullable": true,
+      "type": "double"
+    },
+    {
+      "metadata": {},
+      "name": "steering_feedback_decision_time_s",
+      "nullable": true,
+      "type": "double"
+    },
+    {
+      "metadata": {},
+      "name": "steering_feedback_age_s",
+      "nullable": true,
+      "type": "double"
+    },
+    {
+      "metadata": {},
+      "name": "steering_feedback_stale",
+      "nullable": true,
+      "type": "bool"
+    },
+    {
+      "metadata": {},
+      "name": "steering_feedback_status",
+      "nullable": true,
+      "type": "string"
+    },
+    {
+      "metadata": {},
+      "name": "steering_feedback_rad",
+      "nullable": true,
+      "type": "double"
+    }
+  ],
+  "schema": "episode_id: string\ntick: int64\ndecision_time_s: double\ngnss_valid: bool\ngnss_fresh: bool\ngnss_sequence: int64\ngnss_received_sequence: int64\ngnss_measurement_time_s: double\ngnss_arrival_time_s: double\ngnss_decision_time_s: double\ngnss_age_s: double\ngnss_stale: bool\ngnss_status: string\ngnss_x_m: double\ngnss_y_m: double\nimu_valid: bool\nimu_fresh: bool\nimu_sequence: int64\nimu_received_sequence: int64\nimu_measurement_time_s: double\nimu_arrival_time_s: double\nimu_decision_time_s: double\nimu_age_s: double\nimu_stale: bool\nimu_status: string\nimu_yaw_rate_rad_s: double\nimu_accel_m_s2: double\nodometry_valid: bool\nodometry_fresh: bool\nodometry_sequence: int64\nodometry_received_sequence: int64\nodometry_measurement_time_s: double\nodometry_arrival_time_s: double\nodometry_decision_time_s: double\nodometry_age_s: double\nodometry_stale: bool\nodometry_status: string\nwheel_speed_m_s: double\nwheel_distance_m: double\nlidar_valid: bool\nlidar_fresh: bool\nlidar_sequence: int64\nlidar_received_sequence: int64\nlidar_measurement_time_s: double\nlidar_arrival_time_s: double\nlidar_decision_time_s: double\nlidar_age_s: double\nlidar_stale: bool\nlidar_status: string\nlidar_ranges: string\nsteering_feedback_valid: bool\nsteering_feedback_fresh: bool\nsteering_feedback_sequence: int64\nsteering_feedback_received_sequence: int64\nsteering_feedback_measurement_time_s: double\nsteering_feedback_arrival_time_s: double\nsteering_feedback_decision_time_s: double\nsteering_feedback_age_s: double\nsteering_feedback_stale: bool\nsteering_feedback_status: string\nsteering_feedback_rad: double",
+  "schema_metadata": {}
+}

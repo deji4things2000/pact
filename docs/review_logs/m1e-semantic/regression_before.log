@@ -1,0 +1,289 @@
+FFFFFF                                                                   [100%]
+=================================== FAILURES ===================================
+_______________ test_s01_rejects_invalid_operational_lidar_array _______________
+
+exported_episode = (PosixPath('/private/var/folders/4n/06mch31d0cbcd74b39xf1v300000gp/T/pytest-of-user/pytest-94/test_s01_rejects_invalid...1b550b6bfeb1ab1', ...}, 'config_fingerprint': '081807bf27bd2dc7a22abe687d6cad9dde2e862d85d813c1682c73d3ddaf2802', ...})
+tmp_path = PosixPath('/private/var/folders/4n/06mch31d0cbcd74b39xf1v300000gp/T/pytest-of-user/pytest-94/test_s01_rejects_invalid_opera0')
+
+    def test_s01_rejects_invalid_operational_lidar_array(exported_episode, tmp_path):
+        manifest_path, manifest = exported_episode
+        observations = _read_rows(manifest, "observations")
+        row = next(item for item in observations if item["lidar_valid"])
+        row["lidar_ranges"] = json.dumps([1.0, 2.0])
+        _write_rows(manifest, "observations", observations)
+        _persist_manifest(manifest_path, manifest)
+    
+>       _assert_both_validators_reject(
+            manifest_path, manifest, "lidar.*ray|lidar.*range", tmp_path / "decoded"
+        )
+
+tests/integration/test_m1e_semantic_validation.py:108: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+manifest_path = PosixPath('/private/var/folders/4n/06mch31d0cbcd74b39xf1v300000gp/T/pytest-of-user/pytest-94/test_s01_rejects_invalid_opera0/episode_manifest.json')
+manifest = {'artifact_paths': ['/private/var/folders/4n/06mch31d0cbcd74b39xf1v300000gp/T/pytest-of-user/pytest-94/test_s01_reject...31b550b6bfeb1ab1', ...}, 'config_fingerprint': '081807bf27bd2dc7a22abe687d6cad9dde2e862d85d813c1682c73d3ddaf2802', ...}
+expected_message = 'lidar.*ray|lidar.*range'
+output_dir = PosixPath('/private/var/folders/4n/06mch31d0cbcd74b39xf1v300000gp/T/pytest-of-user/pytest-94/test_s01_rejects_invalid_opera0/decoded')
+
+    def _assert_both_validators_reject(
+        manifest_path: Path, manifest: dict, expected_message: str, output_dir: Path
+    ) -> None:
+        failures = []
+        for validate in (
+            lambda: _validate_episode_artifacts(manifest),
+            lambda: validate_episode(manifest_path, output_dir),
+        ):
+            try:
+                validate()
+            except ValueError as error:
+                assert re.search(expected_message, str(error), re.I)
+                failures.append(error)
+            else:
+                failures.append(None)
+>       assert all(failure is not None for failure in failures)
+E       assert False
+E        +  where False = all(<generator object _assert_both_validators_reject.<locals>.<genexpr> at 0x1224b31d0>)
+
+tests/integration/test_m1e_semantic_validation.py:97: AssertionError
+____________ test_s02_rejects_invalid_clean_acquisition_lidar_array ____________
+
+exported_episode = (PosixPath('/private/var/folders/4n/06mch31d0cbcd74b39xf1v300000gp/T/pytest-of-user/pytest-94/test_s02_rejects_invalid...13630e15301fd77', ...}, 'config_fingerprint': '081807bf27bd2dc7a22abe687d6cad9dde2e862d85d813c1682c73d3ddaf2802', ...})
+tmp_path = PosixPath('/private/var/folders/4n/06mch31d0cbcd74b39xf1v300000gp/T/pytest-of-user/pytest-94/test_s02_rejects_invalid_clean0')
+
+    def test_s02_rejects_invalid_clean_acquisition_lidar_array(exported_episode, tmp_path):
+        manifest_path, manifest = exported_episode
+        acquisition = _read_rows(manifest, "acquisition")
+        row = next(
+            item
+            for item in acquisition
+            if item["channel"] == "lidar" and item["valid"]
+        )
+        row["values"]["lidar_ranges"] = [1.0, 2.0]
+        _write_rows(manifest, "acquisition", acquisition)
+        _persist_manifest(manifest_path, manifest)
+    
+>       _assert_both_validators_reject(
+            manifest_path, manifest, "lidar.*ray|lidar.*range", tmp_path / "decoded"
+        )
+
+tests/integration/test_m1e_semantic_validation.py:125: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+manifest_path = PosixPath('/private/var/folders/4n/06mch31d0cbcd74b39xf1v300000gp/T/pytest-of-user/pytest-94/test_s02_rejects_invalid_clean0/episode_manifest.json')
+manifest = {'artifact_paths': ['/private/var/folders/4n/06mch31d0cbcd74b39xf1v300000gp/T/pytest-of-user/pytest-94/test_s02_reject...713630e15301fd77', ...}, 'config_fingerprint': '081807bf27bd2dc7a22abe687d6cad9dde2e862d85d813c1682c73d3ddaf2802', ...}
+expected_message = 'lidar.*ray|lidar.*range'
+output_dir = PosixPath('/private/var/folders/4n/06mch31d0cbcd74b39xf1v300000gp/T/pytest-of-user/pytest-94/test_s02_rejects_invalid_clean0/decoded')
+
+    def _assert_both_validators_reject(
+        manifest_path: Path, manifest: dict, expected_message: str, output_dir: Path
+    ) -> None:
+        failures = []
+        for validate in (
+            lambda: _validate_episode_artifacts(manifest),
+            lambda: validate_episode(manifest_path, output_dir),
+        ):
+            try:
+                validate()
+            except ValueError as error:
+                assert re.search(expected_message, str(error), re.I)
+                failures.append(error)
+            else:
+                failures.append(None)
+>       assert all(failure is not None for failure in failures)
+E       assert False
+E        +  where False = all(<generator object _assert_both_validators_reject.<locals>.<genexpr> at 0x120441b10>)
+
+tests/integration/test_m1e_semantic_validation.py:97: AssertionError
+______________ test_s03_rejects_unknown_selected_sensor_sequence _______________
+
+exported_episode = (PosixPath('/private/var/folders/4n/06mch31d0cbcd74b39xf1v300000gp/T/pytest-of-user/pytest-94/test_s03_rejects_unknown...fce8f6600283383', ...}, 'config_fingerprint': '081807bf27bd2dc7a22abe687d6cad9dde2e862d85d813c1682c73d3ddaf2802', ...})
+tmp_path = PosixPath('/private/var/folders/4n/06mch31d0cbcd74b39xf1v300000gp/T/pytest-of-user/pytest-94/test_s03_rejects_unknown_selec0')
+
+    def test_s03_rejects_unknown_selected_sensor_sequence(exported_episode, tmp_path):
+        manifest_path, manifest = exported_episode
+        observations = _read_rows(manifest, "observations")
+        observations[0]["lidar_sequence"] = 999_999
+        _write_rows(manifest, "observations", observations)
+        _persist_manifest(manifest_path, manifest)
+    
+>       _assert_both_validators_reject(
+            manifest_path, manifest, "unknown.*(acquisition|sensor).*sequence|sequence.*unknown",
+            tmp_path / "decoded",
+        )
+
+tests/integration/test_m1e_semantic_validation.py:137: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+manifest_path = PosixPath('/private/var/folders/4n/06mch31d0cbcd74b39xf1v300000gp/T/pytest-of-user/pytest-94/test_s03_rejects_unknown_selec0/episode_manifest.json')
+manifest = {'artifact_paths': ['/private/var/folders/4n/06mch31d0cbcd74b39xf1v300000gp/T/pytest-of-user/pytest-94/test_s03_reject...2fce8f6600283383', ...}, 'config_fingerprint': '081807bf27bd2dc7a22abe687d6cad9dde2e862d85d813c1682c73d3ddaf2802', ...}
+expected_message = 'unknown.*(acquisition|sensor).*sequence|sequence.*unknown'
+output_dir = PosixPath('/private/var/folders/4n/06mch31d0cbcd74b39xf1v300000gp/T/pytest-of-user/pytest-94/test_s03_rejects_unknown_selec0/decoded')
+
+    def _assert_both_validators_reject(
+        manifest_path: Path, manifest: dict, expected_message: str, output_dir: Path
+    ) -> None:
+        failures = []
+        for validate in (
+            lambda: _validate_episode_artifacts(manifest),
+            lambda: validate_episode(manifest_path, output_dir),
+        ):
+            try:
+                validate()
+            except ValueError as error:
+                assert re.search(expected_message, str(error), re.I)
+                failures.append(error)
+            else:
+                failures.append(None)
+>       assert all(failure is not None for failure in failures)
+E       assert False
+E        +  where False = all(<generator object _assert_both_validators_reject.<locals>.<genexpr> at 0x1218e9cb0>)
+
+tests/integration/test_m1e_semantic_validation.py:97: AssertionError
+____________ test_s04_rejects_missing_intermediate_observation_tick ____________
+
+exported_episode = (PosixPath('/private/var/folders/4n/06mch31d0cbcd74b39xf1v300000gp/T/pytest-of-user/pytest-94/test_s04_rejects_missing...5a97b54e4688ad6', ...}, 'config_fingerprint': '081807bf27bd2dc7a22abe687d6cad9dde2e862d85d813c1682c73d3ddaf2802', ...})
+tmp_path = PosixPath('/private/var/folders/4n/06mch31d0cbcd74b39xf1v300000gp/T/pytest-of-user/pytest-94/test_s04_rejects_missing_inter0')
+
+    def test_s04_rejects_missing_intermediate_observation_tick(exported_episode, tmp_path):
+        manifest_path, manifest = exported_episode
+        observations = _read_rows(manifest, "observations")
+        observations = [row for row in observations if row["tick"] != 1]
+        _write_rows(manifest, "observations", observations)
+        _persist_manifest(manifest_path, manifest)
+    
+>       _assert_both_validators_reject(
+            manifest_path, manifest, "observation.*(complete|tick|timeline)", tmp_path / "decoded"
+        )
+
+tests/integration/test_m1e_semantic_validation.py:150: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+manifest_path = PosixPath('/private/var/folders/4n/06mch31d0cbcd74b39xf1v300000gp/T/pytest-of-user/pytest-94/test_s04_rejects_missing_inter0/episode_manifest.json')
+manifest = {'artifact_paths': ['/private/var/folders/4n/06mch31d0cbcd74b39xf1v300000gp/T/pytest-of-user/pytest-94/test_s04_reject...a5a97b54e4688ad6', ...}, 'config_fingerprint': '081807bf27bd2dc7a22abe687d6cad9dde2e862d85d813c1682c73d3ddaf2802', ...}
+expected_message = 'observation.*(complete|tick|timeline)'
+output_dir = PosixPath('/private/var/folders/4n/06mch31d0cbcd74b39xf1v300000gp/T/pytest-of-user/pytest-94/test_s04_rejects_missing_inter0/decoded')
+
+    def _assert_both_validators_reject(
+        manifest_path: Path, manifest: dict, expected_message: str, output_dir: Path
+    ) -> None:
+        failures = []
+        for validate in (
+            lambda: _validate_episode_artifacts(manifest),
+            lambda: validate_episode(manifest_path, output_dir),
+        ):
+            try:
+                validate()
+            except ValueError as error:
+                assert re.search(expected_message, str(error), re.I)
+                failures.append(error)
+            else:
+                failures.append(None)
+>       assert all(failure is not None for failure in failures)
+E       assert False
+E        +  where False = all(<generator object _assert_both_validators_reject.<locals>.<genexpr> at 0x122972810>)
+
+tests/integration/test_m1e_semantic_validation.py:97: AssertionError
+____________ test_s05_rejects_negative_command_application_interval ____________
+
+exported_episode = (PosixPath('/private/var/folders/4n/06mch31d0cbcd74b39xf1v300000gp/T/pytest-of-user/pytest-94/test_s05_rejects_negativ...13630e15301fd77', ...}, 'config_fingerprint': '081807bf27bd2dc7a22abe687d6cad9dde2e862d85d813c1682c73d3ddaf2802', ...})
+tmp_path = PosixPath('/private/var/folders/4n/06mch31d0cbcd74b39xf1v300000gp/T/pytest-of-user/pytest-94/test_s05_rejects_negative_comm0')
+
+    def test_s05_rejects_negative_command_application_interval(exported_episode, tmp_path):
+        manifest_path, manifest = exported_episode
+        operational = _read_rows(manifest, "operational")
+        operational[0]["command_application_end_s"] = (
+            operational[0]["command_application_start_s"] - 0.01
+        )
+        _write_rows(manifest, "operational", operational)
+        _persist_manifest(manifest_path, manifest)
+    
+>       _assert_both_validators_reject(
+            manifest_path, manifest, "command.*interval", tmp_path / "decoded"
+        )
+
+tests/integration/test_m1e_semantic_validation.py:164: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+manifest_path = PosixPath('/private/var/folders/4n/06mch31d0cbcd74b39xf1v300000gp/T/pytest-of-user/pytest-94/test_s05_rejects_negative_comm0/episode_manifest.json')
+manifest = {'artifact_paths': ['/private/var/folders/4n/06mch31d0cbcd74b39xf1v300000gp/T/pytest-of-user/pytest-94/test_s05_reject...713630e15301fd77', ...}, 'config_fingerprint': '081807bf27bd2dc7a22abe687d6cad9dde2e862d85d813c1682c73d3ddaf2802', ...}
+expected_message = 'command.*interval'
+output_dir = PosixPath('/private/var/folders/4n/06mch31d0cbcd74b39xf1v300000gp/T/pytest-of-user/pytest-94/test_s05_rejects_negative_comm0/decoded')
+
+    def _assert_both_validators_reject(
+        manifest_path: Path, manifest: dict, expected_message: str, output_dir: Path
+    ) -> None:
+        failures = []
+        for validate in (
+            lambda: _validate_episode_artifacts(manifest),
+            lambda: validate_episode(manifest_path, output_dir),
+        ):
+            try:
+                validate()
+            except ValueError as error:
+                assert re.search(expected_message, str(error), re.I)
+                failures.append(error)
+            else:
+                failures.append(None)
+>       assert all(failure is not None for failure in failures)
+E       assert False
+E        +  where False = all(<generator object _assert_both_validators_reject.<locals>.<genexpr> at 0x1218e8ad0>)
+
+tests/integration/test_m1e_semantic_validation.py:97: AssertionError
+____________ test_s06_rejects_contradictory_sensor_freshness_flags _____________
+
+exported_episode = (PosixPath('/private/var/folders/4n/06mch31d0cbcd74b39xf1v300000gp/T/pytest-of-user/pytest-94/test_s06_rejects_contrad...8fdc72a1b13c61a', ...}, 'config_fingerprint': '081807bf27bd2dc7a22abe687d6cad9dde2e862d85d813c1682c73d3ddaf2802', ...})
+tmp_path = PosixPath('/private/var/folders/4n/06mch31d0cbcd74b39xf1v300000gp/T/pytest-of-user/pytest-94/test_s06_rejects_contradictory0')
+
+    def test_s06_rejects_contradictory_sensor_freshness_flags(exported_episode, tmp_path):
+        manifest_path, manifest = exported_episode
+        observations = _read_rows(manifest, "observations")
+        observations[0].update(
+            {
+                "gnss_valid": True,
+                "gnss_fresh": True,
+                "gnss_stale": True,
+                "gnss_status": "stale",
+            }
+        )
+        _write_rows(manifest, "observations", observations)
+        _persist_manifest(manifest_path, manifest)
+    
+>       _assert_both_validators_reject(
+            manifest_path, manifest, "freshness|stale|validity", tmp_path / "decoded"
+        )
+
+tests/integration/test_m1e_semantic_validation.py:183: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+manifest_path = PosixPath('/private/var/folders/4n/06mch31d0cbcd74b39xf1v300000gp/T/pytest-of-user/pytest-94/test_s06_rejects_contradictory0/episode_manifest.json')
+manifest = {'artifact_paths': ['/private/var/folders/4n/06mch31d0cbcd74b39xf1v300000gp/T/pytest-of-user/pytest-94/test_s06_reject...f8fdc72a1b13c61a', ...}, 'config_fingerprint': '081807bf27bd2dc7a22abe687d6cad9dde2e862d85d813c1682c73d3ddaf2802', ...}
+expected_message = 'freshness|stale|validity'
+output_dir = PosixPath('/private/var/folders/4n/06mch31d0cbcd74b39xf1v300000gp/T/pytest-of-user/pytest-94/test_s06_rejects_contradictory0/decoded')
+
+    def _assert_both_validators_reject(
+        manifest_path: Path, manifest: dict, expected_message: str, output_dir: Path
+    ) -> None:
+        failures = []
+        for validate in (
+            lambda: _validate_episode_artifacts(manifest),
+            lambda: validate_episode(manifest_path, output_dir),
+        ):
+            try:
+                validate()
+            except ValueError as error:
+                assert re.search(expected_message, str(error), re.I)
+                failures.append(error)
+            else:
+                failures.append(None)
+>       assert all(failure is not None for failure in failures)
+E       assert False
+E        +  where False = all(<generator object _assert_both_validators_reject.<locals>.<genexpr> at 0x122973780>)
+
+tests/integration/test_m1e_semantic_validation.py:97: AssertionError
+=========================== short test summary info ============================
+FAILED tests/integration/test_m1e_semantic_validation.py::test_s01_rejects_invalid_operational_lidar_array
+FAILED tests/integration/test_m1e_semantic_validation.py::test_s02_rejects_invalid_clean_acquisition_lidar_array
+FAILED tests/integration/test_m1e_semantic_validation.py::test_s03_rejects_unknown_selected_sensor_sequence
+FAILED tests/integration/test_m1e_semantic_validation.py::test_s04_rejects_missing_intermediate_observation_tick
+FAILED tests/integration/test_m1e_semantic_validation.py::test_s05_rejects_negative_command_application_interval
+FAILED tests/integration/test_m1e_semantic_validation.py::test_s06_rejects_contradictory_sensor_freshness_flags

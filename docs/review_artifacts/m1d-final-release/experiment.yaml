@@ -1,0 +1,9 @@
+seed: 42
+episodes: 1
+episode_duration_s: 20.0
+goal_tolerance_m: 0.20
+output_dir: docs/review_artifacts/m1d-final-release
+vehicle: configs/vehicle.yaml
+nominal_vehicle: configs/nominal_vehicle.yaml
+sensors: configs/sensors.yaml
+scenario_family: straight

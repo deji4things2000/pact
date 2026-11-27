@@ -1,0 +1,44 @@
+$ /opt/anaconda3/bin/python -m secure_robot_navigation.cli split --config /Users/user_1/pact/docs/review_artifacts/sample_dataset_experiment.yaml
+{
+  "seed": 800,
+  "train": [
+    "662cf14aa136-1180849e35e1-s00000800",
+    "65aa40728963-7098e2f8debf-s00000801",
+    "3ed024cccbde-4449d2a8ba5b-s00000802",
+    "3f262c123239-d865bb9f5fce-s00000803",
+    "5c5708e01b66-38af4cb6eae9-s00000806",
+    "782eccac4441-97ee508e28ba-s00000808",
+    "88be316c1a27-938b671aaeb7-s00000809"
+  ],
+  "val": [
+    "e781a2de7c2b-60de7bfb85e2-s00000805"
+  ],
+  "test": [
+    "1f78af23b0c4-4c72a169dcee-s00000804",
+    "7e8bd243cc53-4f94514615c6-s00000807"
+  ],
+  "expected_episodes": 10,
+  "partitioned_episodes": 10,
+  "all_expected_partitioned": true,
+  "pairwise_disjoint": true,
+  "group_policy": "scenario_group; all geometry-matched variants stay together",
+  "group_partitions": {
+    "train": [
+      "3ed024cccbde",
+      "3f262c123239",
+      "5c5708e01b66",
+      "65aa40728963",
+      "662cf14aa136",
+      "782eccac4441",
+      "88be316c1a27"
+    ],
+    "val": [
+      "e781a2de7c2b"
+    ],
+    "test": [
+      "1f78af23b0c4",
+      "7e8bd243cc53"
+    ]
+  },
+  "group_disjoint": true
+}

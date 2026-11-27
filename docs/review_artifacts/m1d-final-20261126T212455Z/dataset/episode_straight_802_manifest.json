@@ -1,0 +1,427 @@
+{
+  "episode_id": "3ed024cccbde-4449d2a8ba5b-s00000802",
+  "scenario_group": "3ed024cccbde",
+  "config_fingerprint": "4449d2a8ba5b52669ecb58da0e5615e7444ec423c8b4a80bd1d6c1ca2f4fac17",
+  "map_id": "straight_corridor",
+  "seed": 802,
+  "schema_version": "milestone-1d/v2",
+  "controller_mode": "operational",
+  "duration_s": 20.0,
+  "goal_tolerance_m": 0.2,
+  "nominal_vehicle_parameters": {
+    "wheelbase_m": 0.26,
+    "max_steering_rad": 0.5235987756,
+    "max_speed_m_s": 1.0,
+    "max_accel_m_s2": 1.0,
+    "max_braking_m_s2": 2.0,
+    "lookahead_m": 0.8,
+    "speed_gain": 1.5
+  },
+  "nominal_config_fingerprint": "7bd675ecabcf9c66f0d28eba0b6234e748ced499144d2213a757411dfaafcd40",
+  "physical_config_fingerprint": "38e3644f94a95040253c02d0cbff458b4fba4ad65468652c32017d56f1f68657",
+  "heading_prior": {
+    "source": "configured_external_prior",
+    "heading_rad": 0.0,
+    "standard_deviation_rad": 3.141592653589793
+  },
+  "vehicle_parameters": {
+    "wheelbase_m": 0.26,
+    "dt_s": 0.05,
+    "max_steering_rad": 0.5235987756,
+    "max_steering_rate_rad_s": 1.0,
+    "max_speed_m_s": 1.0,
+    "max_accel_m_s2": 1.0,
+    "max_braking_m_s2": 2.0,
+    "length_m": 0.42,
+    "width_m": 0.3,
+    "rear_overhang_m": 0.08,
+    "front_overhang_m": 0.08,
+    "actuator_tau_s": 0.1
+  },
+  "sensor_parameters": {
+    "gnss": {
+      "rate_hz": 10,
+      "noise_std_m": 0.03,
+      "bias_m": 0.0,
+      "dropout_probability": 0.0
+    },
+    "imu": {
+      "rate_hz": 20,
+      "yaw_rate_noise_std_rad_s": 0.01,
+      "accel_noise_std_m_s2": 0.05,
+      "yaw_rate_bias_rad_s": 0.0,
+      "accel_bias_m_s2": 0.0,
+      "dropout_probability": 0.0
+    },
+    "odometry": {
+      "rate_hz": 20,
+      "speed_noise_std_m_s": 0.02,
+      "speed_bias_m_s": 0.0,
+      "steering_noise_std_rad": 0.0,
+      "dropout_probability": 0.0
+    },
+    "lidar": {
+      "rate_hz": 10,
+      "rays": 36,
+      "max_range_m": 8.0,
+      "noise_std_m": 0.02,
+      "dropout_probability": 0.0
+    },
+    "steering_feedback": {
+      "rate_hz": 20,
+      "noise_std_rad": 0.0,
+      "bias_rad": 0.0,
+      "dropout_probability": 0.0
+    }
+  },
+  "scenario": {
+    "start": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "goal": [
+      8.992456203598932,
+      -0.027119377908239845
+    ],
+    "waypoints": [
+      [
+        1.0,
+        -0.027119377908239845
+      ],
+      [
+        1.9990570254498665,
+        -0.027119377908239845
+      ],
+      [
+        2.998114050899733,
+        -0.027119377908239845
+      ],
+      [
+        3.9971710763495993,
+        -0.027119377908239845
+      ],
+      [
+        4.996228101799466,
+        -0.027119377908239845
+      ],
+      [
+        5.995285127249333,
+        -0.027119377908239845
+      ],
+      [
+        6.994342152699199,
+        -0.027119377908239845
+      ],
+      [
+        7.993399178149065,
+        -0.027119377908239845
+      ],
+      [
+        8.992456203598932,
+        -0.027119377908239845
+      ]
+    ],
+    "map_bounds": [
+      -20.0,
+      -20.0,
+      20.0,
+      20.0
+    ],
+    "obstacles": []
+  },
+  "result": {
+    "episode_id": "3ed024cccbde-4449d2a8ba5b-s00000802",
+    "map_id": "straight_corridor",
+    "seed": 802,
+    "collision": false,
+    "goal_reached": true,
+    "timeout": false,
+    "controlled_stop": false,
+    "steps": 201,
+    "final_distance_m": 0.1879474612825851,
+    "distance_traveled_m": 8.805465443504753,
+    "minimum_clearance_m": null,
+    "simulation_duration_s": 10.05,
+    "tracking_rmse_m": 0.2778376897891737,
+    "max_velocity_m_s": 1.0,
+    "max_steering_rad": 0.08024465150479149,
+    "max_steering_rate_rad_s": 0.2838636758507368,
+    "max_acceleration_m_s2": 1.0000000000000002,
+    "max_braking_m_s2": 0.48300795846179634,
+    "terminal_reason": "goal"
+  },
+  "artifact_paths": [
+    "/Users/user_1/pact/docs/review_artifacts/m1d-final-20261126T212455Z/dataset/episode_straight_802.csv",
+    "/Users/user_1/pact/docs/review_artifacts/m1d-final-20261126T212455Z/dataset/episode_straight_802.parquet",
+    "/Users/user_1/pact/docs/review_artifacts/m1d-final-20261126T212455Z/dataset/episode_straight_802.observations.csv",
+    "/Users/user_1/pact/docs/review_artifacts/m1d-final-20261126T212455Z/dataset/episode_straight_802.observations.parquet",
+    "/Users/user_1/pact/docs/review_artifacts/m1d-final-20261126T212455Z/dataset/episode_straight_802.acquisition.csv",
+    "/Users/user_1/pact/docs/review_artifacts/m1d-final-20261126T212455Z/dataset/episode_straight_802.acquisition.parquet",
+    "/Users/user_1/pact/docs/review_artifacts/m1d-final-20261126T212455Z/dataset/episode_straight_802.operational.csv",
+    "/Users/user_1/pact/docs/review_artifacts/m1d-final-20261126T212455Z/dataset/episode_straight_802.operational.parquet"
+  ],
+  "artifact_roles": {
+    "truth_csv": "/Users/user_1/pact/docs/review_artifacts/m1d-final-20261126T212455Z/dataset/episode_straight_802.csv",
+    "truth_parquet": "/Users/user_1/pact/docs/review_artifacts/m1d-final-20261126T212455Z/dataset/episode_straight_802.parquet",
+    "observations_csv": "/Users/user_1/pact/docs/review_artifacts/m1d-final-20261126T212455Z/dataset/episode_straight_802.observations.csv",
+    "observations_parquet": "/Users/user_1/pact/docs/review_artifacts/m1d-final-20261126T212455Z/dataset/episode_straight_802.observations.parquet",
+    "acquisition_csv": "/Users/user_1/pact/docs/review_artifacts/m1d-final-20261126T212455Z/dataset/episode_straight_802.acquisition.csv",
+    "acquisition_parquet": "/Users/user_1/pact/docs/review_artifacts/m1d-final-20261126T212455Z/dataset/episode_straight_802.acquisition.parquet",
+    "operational_csv": "/Users/user_1/pact/docs/review_artifacts/m1d-final-20261126T212455Z/dataset/episode_straight_802.operational.csv",
+    "operational_parquet": "/Users/user_1/pact/docs/review_artifacts/m1d-final-20261126T212455Z/dataset/episode_straight_802.operational.parquet"
+  },
+  "table_schemas": {
+    "truth": {
+      "columns": [
+        "episode_id",
+        "scenario_group",
+        "config_fingerprint",
+        "tick",
+        "scheduled",
+        "channel_sequence",
+        "freshness_age_s",
+        "timestamp_s",
+        "physical_time_s",
+        "dt_s",
+        "x_m",
+        "y_m",
+        "psi_rad",
+        "speed_m_s",
+        "actual_steering_rad",
+        "target_accel_m_s2",
+        "realized_accel_m_s2",
+        "terminal_reason"
+      ],
+      "dtypes": {
+        "episode_id": "object",
+        "scenario_group": "object",
+        "config_fingerprint": "object",
+        "tick": "int64",
+        "scheduled": "bool",
+        "channel_sequence": "int64",
+        "freshness_age_s": "float64",
+        "timestamp_s": "float64",
+        "physical_time_s": "float64",
+        "dt_s": "float64",
+        "x_m": "float64",
+        "y_m": "float64",
+        "psi_rad": "float64",
+        "speed_m_s": "float64",
+        "actual_steering_rad": "float64",
+        "target_accel_m_s2": "float64",
+        "realized_accel_m_s2": "float64",
+        "terminal_reason": "object"
+      }
+    },
+    "observations": {
+      "columns": [
+        "episode_id",
+        "tick",
+        "decision_time_s",
+        "gnss_valid",
+        "gnss_fresh",
+        "gnss_sequence",
+        "gnss_received_sequence",
+        "gnss_measurement_time_s",
+        "gnss_arrival_time_s",
+        "gnss_decision_time_s",
+        "gnss_age_s",
+        "gnss_stale",
+        "gnss_status",
+        "gnss_x_m",
+        "gnss_y_m",
+        "imu_valid",
+        "imu_fresh",
+        "imu_sequence",
+        "imu_received_sequence",
+        "imu_measurement_time_s",
+        "imu_arrival_time_s",
+        "imu_decision_time_s",
+        "imu_age_s",
+        "imu_stale",
+        "imu_status",
+        "imu_yaw_rate_rad_s",
+        "imu_accel_m_s2",
+        "odometry_valid",
+        "odometry_fresh",
+        "odometry_sequence",
+        "odometry_received_sequence",
+        "odometry_measurement_time_s",
+        "odometry_arrival_time_s",
+        "odometry_decision_time_s",
+        "odometry_age_s",
+        "odometry_stale",
+        "odometry_status",
+        "wheel_speed_m_s",
+        "wheel_distance_m",
+        "lidar_valid",
+        "lidar_fresh",
+        "lidar_sequence",
+        "lidar_received_sequence",
+        "lidar_measurement_time_s",
+        "lidar_arrival_time_s",
+        "lidar_decision_time_s",
+        "lidar_age_s",
+        "lidar_stale",
+        "lidar_status",
+        "lidar_ranges",
+        "steering_feedback_valid",
+        "steering_feedback_fresh",
+        "steering_feedback_sequence",
+        "steering_feedback_received_sequence",
+        "steering_feedback_measurement_time_s",
+        "steering_feedback_arrival_time_s",
+        "steering_feedback_decision_time_s",
+        "steering_feedback_age_s",
+        "steering_feedback_stale",
+        "steering_feedback_status",
+        "steering_feedback_rad"
+      ],
+      "dtypes": {
+        "episode_id": "object",
+        "tick": "int64",
+        "decision_time_s": "float64",
+        "gnss_valid": "bool",
+        "gnss_fresh": "bool",
+        "gnss_sequence": "int64",
+        "gnss_received_sequence": "float64",
+        "gnss_measurement_time_s": "float64",
+        "gnss_arrival_time_s": "float64",
+        "gnss_decision_time_s": "float64",
+        "gnss_age_s": "float64",
+        "gnss_stale": "bool",
+        "gnss_status": "object",
+        "gnss_x_m": "float64",
+        "gnss_y_m": "float64",
+        "imu_valid": "bool",
+        "imu_fresh": "bool",
+        "imu_sequence": "int64",
+        "imu_received_sequence": "int64",
+        "imu_measurement_time_s": "float64",
+        "imu_arrival_time_s": "float64",
+        "imu_decision_time_s": "float64",
+        "imu_age_s": "float64",
+        "imu_stale": "bool",
+        "imu_status": "object",
+        "imu_yaw_rate_rad_s": "float64",
+        "imu_accel_m_s2": "float64",
+        "odometry_valid": "bool",
+        "odometry_fresh": "bool",
+        "odometry_sequence": "int64",
+        "odometry_received_sequence": "int64",
+        "odometry_measurement_time_s": "float64",
+        "odometry_arrival_time_s": "float64",
+        "odometry_decision_time_s": "float64",
+        "odometry_age_s": "float64",
+        "odometry_stale": "bool",
+        "odometry_status": "object",
+        "wheel_speed_m_s": "float64",
+        "wheel_distance_m": "float64",
+        "lidar_valid": "bool",
+        "lidar_fresh": "bool",
+        "lidar_sequence": "int64",
+        "lidar_received_sequence": "float64",
+        "lidar_measurement_time_s": "float64",
+        "lidar_arrival_time_s": "float64",
+        "lidar_decision_time_s": "float64",
+        "lidar_age_s": "float64",
+        "lidar_stale": "bool",
+        "lidar_status": "object",
+        "lidar_ranges": "object",
+        "steering_feedback_valid": "bool",
+        "steering_feedback_fresh": "bool",
+        "steering_feedback_sequence": "int64",
+        "steering_feedback_received_sequence": "int64",
+        "steering_feedback_measurement_time_s": "float64",
+        "steering_feedback_arrival_time_s": "float64",
+        "steering_feedback_decision_time_s": "float64",
+        "steering_feedback_age_s": "float64",
+        "steering_feedback_stale": "bool",
+        "steering_feedback_status": "object",
+        "steering_feedback_rad": "float64"
+      }
+    },
+    "acquisition": {
+      "columns": [
+        "channel",
+        "sequence",
+        "measurement_time_s",
+        "arrival_time_s",
+        "valid",
+        "values",
+        "units",
+        "scheduled",
+        "dropped",
+        "status",
+        "episode_id",
+        "tick"
+      ],
+      "dtypes": {
+        "channel": "object",
+        "sequence": "int64",
+        "measurement_time_s": "float64",
+        "arrival_time_s": "float64",
+        "valid": "bool",
+        "values": "object",
+        "units": "object",
+        "scheduled": "bool",
+        "dropped": "bool",
+        "status": "object",
+        "episode_id": "object",
+        "tick": "int64"
+      }
+    },
+    "operational": {
+      "columns": [
+        "episode_id",
+        "tick",
+        "command_issue_time_s",
+        "command_application_start_s",
+        "command_application_end_s",
+        "estimator_decision_time_s",
+        "message_ids_used",
+        "command_estimate_x_m",
+        "command_estimate_y_m",
+        "command_estimate_psi_rad",
+        "command_estimate_v_m_s",
+        "intended_accel_m_s2",
+        "intended_steering_rad"
+      ],
+      "dtypes": {
+        "episode_id": "object",
+        "tick": "int64",
+        "command_issue_time_s": "float64",
+        "command_application_start_s": "float64",
+        "command_application_end_s": "float64",
+        "estimator_decision_time_s": "float64",
+        "message_ids_used": "object",
+        "command_estimate_x_m": "float64",
+        "command_estimate_y_m": "float64",
+        "command_estimate_psi_rad": "float64",
+        "command_estimate_v_m_s": "float64",
+        "intended_accel_m_s2": "float64",
+        "intended_steering_rad": "float64"
+      }
+    }
+  },
+  "artifact_sha256": {
+    "/Users/user_1/pact/docs/review_artifacts/m1d-final-20261126T212455Z/dataset/episode_straight_802.csv": "d1e4fcef42d7476018139ecfe29a639764ae2a6d23f778ac6d52955a904a4693",
+    "/Users/user_1/pact/docs/review_artifacts/m1d-final-20261126T212455Z/dataset/episode_straight_802.parquet": "6488c44240f1e77ab6fdf4c808c2fd34895511d94e67774f57f37854547bdb56",
+    "/Users/user_1/pact/docs/review_artifacts/m1d-final-20261126T212455Z/dataset/episode_straight_802.observations.csv": "92a437d96616c93d5fcadcbce5c3befb3d7442d1a88237c8e31dc59c595e56cd",
+    "/Users/user_1/pact/docs/review_artifacts/m1d-final-20261126T212455Z/dataset/episode_straight_802.observations.parquet": "82da53f84e0c9dd36e1aec5ec81b24cb52a8fdaa7d37c644c2e16e1c82e45eaf",
+    "/Users/user_1/pact/docs/review_artifacts/m1d-final-20261126T212455Z/dataset/episode_straight_802.acquisition.csv": "789a252c877c953c4fa5909293bea8904d3bc0d1c1e034463891a7b7b238a932",
+    "/Users/user_1/pact/docs/review_artifacts/m1d-final-20261126T212455Z/dataset/episode_straight_802.acquisition.parquet": "65eea1b4d3a174c1c3bcc886797415a610995a1059cec538cf2d49c2ed1d804f",
+    "/Users/user_1/pact/docs/review_artifacts/m1d-final-20261126T212455Z/dataset/episode_straight_802.operational.csv": "6dbb8a8538bd5148f08a3e6cd26943981afd0b897d748522477b046d46ce50fb",
+    "/Users/user_1/pact/docs/review_artifacts/m1d-final-20261126T212455Z/dataset/episode_straight_802.operational.parquet": "c41d6828d6227292e59201936a83d6b8ca5081e7302b30c65c24e856a3c751ae"
+  },
+  "git_commit": "77bf1d613b937c273d77e808ced16207d7bb467f",
+  "git_dirty": true,
+  "dependency_versions": {
+    "numpy": "1.26.4",
+    "pandas": "2.1.3",
+    "pyarrow": "22.0.0",
+    "python": "3.12.2"
+  }
+}

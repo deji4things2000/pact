@@ -1,0 +1,44 @@
+$ /opt/anaconda3/bin/python3.12 -m secure_robot_navigation.cli split --config /var/folders/4n/06mch31d0cbcd74b39xf1v300000gp/T/m1d-release-kuj_cjdw/experiment.yaml
+{
+  "seed": 700,
+  "train": [
+    "2743cc4bb12c-4eebf3f39639-s00000701",
+    "81f73868d0d7-2e2b8a98ba0a-s00000702",
+    "183a74d21dab-f5146b2b306b-s00000704",
+    "749d73ab5f2d-ee8f033e8212-s00000705",
+    "74ccf80a4532-bd49ae9412f9-s00000707",
+    "dcb818d8b998-f2266dd9d7bc-s00000708",
+    "b0f1d10ae03a-c898d8be3b67-s00000709"
+  ],
+  "val": [
+    "ae15f66cef5b-8914e94047b8-s00000703"
+  ],
+  "test": [
+    "5fc080f5694c-2895d5c0eccf-s00000700",
+    "6da62be26934-6dbcaa4b697a-s00000706"
+  ],
+  "expected_episodes": 10,
+  "partitioned_episodes": 10,
+  "all_expected_partitioned": true,
+  "pairwise_disjoint": true,
+  "group_policy": "scenario_group; all geometry-matched variants stay together",
+  "group_partitions": {
+    "train": [
+      "183a74d21dab",
+      "2743cc4bb12c",
+      "749d73ab5f2d",
+      "74ccf80a4532",
+      "81f73868d0d7",
+      "b0f1d10ae03a",
+      "dcb818d8b998"
+    ],
+    "val": [
+      "ae15f66cef5b"
+    ],
+    "test": [
+      "5fc080f5694c",
+      "6da62be26934"
+    ]
+  },
+  "group_disjoint": true
+}

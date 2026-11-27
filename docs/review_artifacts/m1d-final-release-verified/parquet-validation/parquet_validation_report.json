@@ -1,0 +1,32 @@
+{
+  "episodes_validated": 1,
+  "float_comparison_tolerance": {
+    "absolute": 1e-12,
+    "relative": 1e-12
+  },
+  "results": [
+    {
+      "artifact_sha256": {
+        "/Users/user_1/pact/docs/review_artifacts/m1d-final-release-verified/nominal_seed_42.acquisition.csv": "bb982871833aba88e02d512df1af529caa4f3d355650435850d7c7b88a2598d5",
+        "/Users/user_1/pact/docs/review_artifacts/m1d-final-release-verified/nominal_seed_42.acquisition.parquet": "39f236aa88b7133c492ee11784b44c92280647f2ac4f2800784a684901910b49",
+        "/Users/user_1/pact/docs/review_artifacts/m1d-final-release-verified/nominal_seed_42.csv": "a9c3ac082480621b3206d87cc480dea3c650e50d7830a0a03ff8848700c25eb9",
+        "/Users/user_1/pact/docs/review_artifacts/m1d-final-release-verified/nominal_seed_42.observations.csv": "1dcbd71e80566403414a3577eb2aeca4032f949bd71b7452cab85e698bf32d1a",
+        "/Users/user_1/pact/docs/review_artifacts/m1d-final-release-verified/nominal_seed_42.observations.parquet": "5c13dbaa4a021fd353b32e5a6bead76a4596ba6e34f93364dd6d397d06b6649a",
+        "/Users/user_1/pact/docs/review_artifacts/m1d-final-release-verified/nominal_seed_42.operational.csv": "b25a6d11c95697463727f923b9443035214b9d1c53f1b87cc523014ec1b0d192",
+        "/Users/user_1/pact/docs/review_artifacts/m1d-final-release-verified/nominal_seed_42.operational.parquet": "ecb4ac3e44237e6a3dcd41b00691a842122eaa9893a0ddd1275daa0ed118d3b4",
+        "/Users/user_1/pact/docs/review_artifacts/m1d-final-release-verified/nominal_seed_42.parquet": "f559970c31f7094ad8763d21d8b903ad44921f6b1da517b89c91be67360f06a2"
+      },
+      "episode_id": "6605d64f3b43-c784b5b71d57-s00000042",
+      "manifest": "/Users/user_1/pact/docs/review_artifacts/m1d-final-release-verified/nominal_seed_42_manifest.json",
+      "rows": {
+        "acquisition": 940,
+        "observations": 188,
+        "operational": 187,
+        "truth": 188
+      },
+      "status": "passed"
+    }
+  ],
+  "schema_version": "m1d-parquet-validation/v1",
+  "status": "passed"
+}

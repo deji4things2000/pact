@@ -1,0 +1,3 @@
+$ /opt/anaconda3/bin/python3.12 -m pytest tests/unit/test_m1d_manifest.py tests/integration/test_m1d_negative_matrix.py tests/integration/test_m1d_parquet_validation.py tests/integration/test_m1d_remaining_runtime_fixes.py tests/integration/test_m1e_semantic_validation.py tests/unit/test_split_manifest.py -q
+........................................................................ [ 78%]
+....................                                                     [100%]

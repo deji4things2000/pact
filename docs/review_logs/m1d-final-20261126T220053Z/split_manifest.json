@@ -1,0 +1,55 @@
+{
+  "seed": 700,
+  "train": [
+    "2743cc4bb12c-a0631e55d1a0-s00000701",
+    "81f73868d0d7-213d5883b1c5-s00000702",
+    "183a74d21dab-2c26a412047e-s00000704",
+    "749d73ab5f2d-b988935c167e-s00000705",
+    "74ccf80a4532-944a13bdea8e-s00000707",
+    "dcb818d8b998-c2587f03aa33-s00000708",
+    "b0f1d10ae03a-5b9be6a1345b-s00000709"
+  ],
+  "val": [
+    "ae15f66cef5b-f2394ba9da8e-s00000703"
+  ],
+  "test": [
+    "5fc080f5694c-44bca4730847-s00000700",
+    "6da62be26934-6afa40d6a411-s00000706"
+  ],
+  "scenario_groups": {
+    "5fc080f5694c-44bca4730847-s00000700": "5fc080f5694c",
+    "2743cc4bb12c-a0631e55d1a0-s00000701": "2743cc4bb12c",
+    "81f73868d0d7-213d5883b1c5-s00000702": "81f73868d0d7",
+    "ae15f66cef5b-f2394ba9da8e-s00000703": "ae15f66cef5b",
+    "183a74d21dab-2c26a412047e-s00000704": "183a74d21dab",
+    "749d73ab5f2d-b988935c167e-s00000705": "749d73ab5f2d",
+    "6da62be26934-6afa40d6a411-s00000706": "6da62be26934",
+    "74ccf80a4532-944a13bdea8e-s00000707": "74ccf80a4532",
+    "dcb818d8b998-c2587f03aa33-s00000708": "dcb818d8b998",
+    "b0f1d10ae03a-5b9be6a1345b-s00000709": "b0f1d10ae03a"
+  },
+  "expected_episodes": 10,
+  "partitioned_episodes": 10,
+  "all_expected_partitioned": true,
+  "pairwise_disjoint": true,
+  "group_policy": "scenario_group; all geometry-matched variants stay together",
+  "group_partitions": {
+    "train": [
+      "183a74d21dab",
+      "2743cc4bb12c",
+      "749d73ab5f2d",
+      "74ccf80a4532",
+      "81f73868d0d7",
+      "b0f1d10ae03a",
+      "dcb818d8b998"
+    ],
+    "val": [
+      "ae15f66cef5b"
+    ],
+    "test": [
+      "5fc080f5694c",
+      "6da62be26934"
+    ]
+  },
+  "group_disjoint": true
+}

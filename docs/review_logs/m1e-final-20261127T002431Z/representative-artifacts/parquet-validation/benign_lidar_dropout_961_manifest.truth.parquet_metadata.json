@@ -1,0 +1,377 @@
+{
+  "created_by": "parquet-cpp-arrow version 22.0.0",
+  "file": "/Users/user_1/pact/docs/review_logs/m1e-final-20261127T002431Z/representative-artifacts/robustness/benign_lidar_dropout_961.parquet",
+  "format_version": "2.6",
+  "num_columns": 18,
+  "num_row_groups": 1,
+  "num_rows": 120,
+  "row_groups": [
+    {
+      "columns": [
+        {
+          "compressed_size_bytes": 166,
+          "compression": "SNAPPY",
+          "encodings": [
+            "PLAIN",
+            "RLE",
+            "RLE_DICTIONARY"
+          ],
+          "has_statistics": true,
+          "logical_type": "string",
+          "path": "episode_id",
+          "physical_type": "BYTE_ARRAY",
+          "statistics": {
+            "distinct_count": null,
+            "max": "'4c97a299be45-db7767fd6d1b-s00000961'",
+            "min": "'4c97a299be45-db7767fd6d1b-s00000961'",
+            "null_count": 0
+          },
+          "uncompressed_size_bytes": 162
+        },
+        {
+          "compressed_size_bytes": 97,
+          "compression": "SNAPPY",
+          "encodings": [
+            "PLAIN",
+            "RLE",
+            "RLE_DICTIONARY"
+          ],
+          "has_statistics": true,
+          "logical_type": "string",
+          "path": "scenario_group",
+          "physical_type": "BYTE_ARRAY",
+          "statistics": {
+            "distinct_count": null,
+            "max": "'4c97a299be45'",
+            "min": "'4c97a299be45'",
+            "null_count": 0
+          },
+          "uncompressed_size_bytes": 93
+        },
+        {
+          "compressed_size_bytes": 256,
+          "compression": "SNAPPY",
+          "encodings": [
+            "PLAIN",
+            "RLE",
+            "RLE_DICTIONARY"
+          ],
+          "has_statistics": true,
+          "logical_type": "string",
+          "path": "config_fingerprint",
+          "physical_type": "BYTE_ARRAY",
+          "statistics": {
+            "distinct_count": null,
+            "max": "'db7767fd6d1b356c8354d1d1cb84870a5180e733ce6bbf4c0cf6fd650d918994'",
+            "min": "'db7767fd6d1b356c8354d1d1cb84870a5180e733ce6bbf4c0cf6fd650d918994'",
+            "null_count": 0
+          },
+          "uncompressed_size_bytes": 251
+        },
+        {
+          "compressed_size_bytes": 695,
+          "compression": "SNAPPY",
+          "encodings": [
+            "PLAIN",
+            "RLE",
+            "RLE_DICTIONARY"
+          ],
+          "has_statistics": true,
+          "logical_type": "int64",
+          "path": "tick",
+          "physical_type": "INT64",
+          "statistics": {
+            "distinct_count": null,
+            "max": "119",
+            "min": "0",
+            "null_count": 0
+          },
+          "uncompressed_size_bytes": 1157
+        },
+        {
+          "compressed_size_bytes": 60,
+          "compression": "SNAPPY",
+          "encodings": [
+            "RLE",
+            "PLAIN"
+          ],
+          "has_statistics": true,
+          "logical_type": "bool",
+          "path": "scheduled",
+          "physical_type": "BOOLEAN",
+          "statistics": {
+            "distinct_count": null,
+            "max": "True",
+            "min": "False",
+            "null_count": 0
+          },
+          "uncompressed_size_bytes": 58
+        },
+        {
+          "compressed_size_bytes": 695,
+          "compression": "SNAPPY",
+          "encodings": [
+            "PLAIN",
+            "RLE",
+            "RLE_DICTIONARY"
+          ],
+          "has_statistics": true,
+          "logical_type": "int64",
+          "path": "channel_sequence",
+          "physical_type": "INT64",
+          "statistics": {
+            "distinct_count": null,
+            "max": "119",
+            "min": "0",
+            "null_count": 0
+          },
+          "uncompressed_size_bytes": 1157
+        },
+        {
+          "compressed_size_bytes": 101,
+          "compression": "SNAPPY",
+          "encodings": [
+            "PLAIN",
+            "RLE",
+            "RLE_DICTIONARY"
+          ],
+          "has_statistics": true,
+          "logical_type": "double",
+          "path": "freshness_age_s",
+          "physical_type": "DOUBLE",
+          "statistics": {
+            "distinct_count": null,
+            "max": "0.0",
+            "min": "-0.0",
+            "null_count": 0
+          },
+          "uncompressed_size_bytes": 97
+        },
+        {
+          "compressed_size_bytes": 725,
+          "compression": "SNAPPY",
+          "encodings": [
+            "PLAIN",
+            "RLE",
+            "RLE_DICTIONARY"
+          ],
+          "has_statistics": true,
+          "logical_type": "double",
+          "path": "timestamp_s",
+          "physical_type": "DOUBLE",
+          "statistics": {
+            "distinct_count": null,
+            "max": "5.95",
+            "min": "-0.0",
+            "null_count": 0
+          },
+          "uncompressed_size_bytes": 1157
+        },
+        {
+          "compressed_size_bytes": 725,
+          "compression": "SNAPPY",
+          "encodings": [
+            "PLAIN",
+            "RLE",
+            "RLE_DICTIONARY"
+          ],
+          "has_statistics": true,
+          "logical_type": "double",
+          "path": "physical_time_s",
+          "physical_type": "DOUBLE",
+          "statistics": {
+            "distinct_count": null,
+            "max": "5.95",
+            "min": "-0.0",
+            "null_count": 0
+          },
+          "uncompressed_size_bytes": 1157
+        },
+        {
+          "compressed_size_bytes": 101,
+          "compression": "SNAPPY",
+          "encodings": [
+            "PLAIN",
+            "RLE",
+            "RLE_DICTIONARY"
+          ],
+          "has_statistics": true,
+          "logical_type": "double",
+          "path": "dt_s",
+          "physical_type": "DOUBLE",
+          "statistics": {
+            "distinct_count": null,
+            "max": "0.05",
+            "min": "0.05",
+            "null_count": 0
+          },
+          "uncompressed_size_bytes": 97
+        },
+        {
+          "compressed_size_bytes": 1161,
+          "compression": "SNAPPY",
+          "encodings": [
+            "PLAIN",
+            "RLE",
+            "RLE_DICTIONARY"
+          ],
+          "has_statistics": true,
+          "logical_type": "double",
+          "path": "x_m",
+          "physical_type": "DOUBLE",
+          "statistics": {
+            "distinct_count": null,
+            "max": "3.15731502261651",
+            "min": "-0.0",
+            "null_count": 0
+          },
+          "uncompressed_size_bytes": 1157
+        },
+        {
+          "compressed_size_bytes": 1161,
+          "compression": "SNAPPY",
+          "encodings": [
+            "PLAIN",
+            "RLE",
+            "RLE_DICTIONARY"
+          ],
+          "has_statistics": true,
+          "logical_type": "double",
+          "path": "y_m",
+          "physical_type": "DOUBLE",
+          "statistics": {
+            "distinct_count": null,
+            "max": "2.984961542118706",
+            "min": "-0.0",
+            "null_count": 0
+          },
+          "uncompressed_size_bytes": 1157
+        },
+        {
+          "compressed_size_bytes": 1160,
+          "compression": "SNAPPY",
+          "encodings": [
+            "PLAIN",
+            "RLE",
+            "RLE_DICTIONARY"
+          ],
+          "has_statistics": true,
+          "logical_type": "double",
+          "path": "psi_rad",
+          "physical_type": "DOUBLE",
+          "statistics": {
+            "distinct_count": null,
+            "max": "1.4864020209391828",
+            "min": "-0.0",
+            "null_count": 0
+          },
+          "uncompressed_size_bytes": 1157
+        },
+        {
+          "compressed_size_bytes": 1114,
+          "compression": "SNAPPY",
+          "encodings": [
+            "PLAIN",
+            "RLE",
+            "RLE_DICTIONARY"
+          ],
+          "has_statistics": true,
+          "logical_type": "double",
+          "path": "speed_m_s",
+          "physical_type": "DOUBLE",
+          "statistics": {
+            "distinct_count": null,
+            "max": "1.0",
+            "min": "-0.0",
+            "null_count": 0
+          },
+          "uncompressed_size_bytes": 1125
+        },
+        {
+          "compressed_size_bytes": 1161,
+          "compression": "SNAPPY",
+          "encodings": [
+            "PLAIN",
+            "RLE",
+            "RLE_DICTIONARY"
+          ],
+          "has_statistics": true,
+          "logical_type": "double",
+          "path": "actual_steering_rad",
+          "physical_type": "DOUBLE",
+          "statistics": {
+            "distinct_count": null,
+            "max": "0.12754248014763564",
+            "min": "-0.0",
+            "null_count": 0
+          },
+          "uncompressed_size_bytes": 1157
+        },
+        {
+          "compressed_size_bytes": 1108,
+          "compression": "SNAPPY",
+          "encodings": [
+            "PLAIN",
+            "RLE",
+            "RLE_DICTIONARY"
+          ],
+          "has_statistics": true,
+          "logical_type": "double",
+          "path": "target_accel_m_s2",
+          "physical_type": "DOUBLE",
+          "statistics": {
+            "distinct_count": null,
+            "max": "1.0",
+            "min": "-0.4763498322376112",
+            "null_count": 0
+          },
+          "uncompressed_size_bytes": 1109
+        },
+        {
+          "compressed_size_bytes": 1089,
+          "compression": "SNAPPY",
+          "encodings": [
+            "PLAIN",
+            "RLE",
+            "RLE_DICTIONARY"
+          ],
+          "has_statistics": true,
+          "logical_type": "double",
+          "path": "realized_accel_m_s2",
+          "physical_type": "DOUBLE",
+          "statistics": {
+            "distinct_count": null,
+            "max": "1.0000000000000002",
+            "min": "-0.4763498322376103",
+            "null_count": 0
+          },
+          "uncompressed_size_bytes": 1093
+        },
+        {
+          "compressed_size_bytes": 75,
+          "compression": "SNAPPY",
+          "encodings": [
+            "PLAIN",
+            "RLE",
+            "RLE_DICTIONARY"
+          ],
+          "has_statistics": true,
+          "logical_type": "string",
+          "path": "terminal_reason",
+          "physical_type": "BYTE_ARRAY",
+          "statistics": {
+            "distinct_count": null,
+            "max": "'goal'",
+            "min": "'goal'",
+            "null_count": 119
+          },
+          "uncompressed_size_bytes": 71
+        }
+      ],
+      "index": 0,
+      "num_rows": 120,
+      "total_byte_size": 13412
+    }
+  ],
+  "serialized_size": 9652
+}

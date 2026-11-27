@@ -1,0 +1,1 @@
+$ /opt/anaconda3/bin/python3.12 scripts/nominal_validation.py --start-seed 200 --output /Users/user_1/pact/docs/review_logs/m1d-final-20261126T212238Z/historical-operational.csv --mode operational

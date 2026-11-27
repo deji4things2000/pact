@@ -1,0 +1,36 @@
+$ /opt/anaconda3/bin/python -m secure_robot_navigation.cli split --config /Users/user_1/pact/docs/review_logs/m1e-closure/expanded-negative-matrix-corrected/split-path/E-N21/release.yaml
+return_code=0
+{
+  "seed": 42,
+  "train": [
+    "294145a3cad8-cbdf3b114068-s00000052"
+  ],
+  "val": [
+    "25ad3728daea-03ecc1c86fb1-s00000051"
+  ],
+  "test": [
+    "77c9283490a8-2c494f3886d7-s00000050"
+  ],
+  "scenario_groups": {
+    "77c9283490a8-2c494f3886d7-s00000050": "77c9283490a8",
+    "25ad3728daea-03ecc1c86fb1-s00000051": "25ad3728daea",
+    "294145a3cad8-cbdf3b114068-s00000052": "294145a3cad8"
+  },
+  "expected_episodes": 3,
+  "partitioned_episodes": 3,
+  "all_expected_partitioned": true,
+  "pairwise_disjoint": true,
+  "group_policy": "scenario_group; all geometry-matched variants stay together",
+  "group_partitions": {
+    "train": [
+      "294145a3cad8"
+    ],
+    "val": [
+      "25ad3728daea"
+    ],
+    "test": [
+      "77c9283490a8"
+    ]
+  },
+  "group_disjoint": true
+}

@@ -1,0 +1,11 @@
+episode_id,tick,command_issue_time_s,command_application_start_s,command_application_end_s,estimator_decision_time_s,message_ids_used,command_estimate_x_m,command_estimate_y_m,command_estimate_psi_rad,command_estimate_v_m_s,intended_accel_m_s2,intended_steering_rad
+ce89c6de310b-79e9c72086ec-s00000964,0,0.0,0.0,0.05,0.0,"{""gnss"": null, ""imu"": 1, ""lidar"": 1, ""odometry"": 1, ""steering_feedback"": 1}",0.0,0.0,0.0,0.0,0.0,0.0
+ce89c6de310b-79e9c72086ec-s00000964,1,0.05,0.05,0.1,0.05,"{""gnss"": null, ""imu"": 2, ""lidar"": 1, ""odometry"": 2, ""steering_feedback"": 2}",0.0,0.0,0.0,0.0,0.0,0.0
+ce89c6de310b-79e9c72086ec-s00000964,2,0.1,0.1,0.15000000000000002,0.1,"{""gnss"": null, ""imu"": 3, ""lidar"": 3, ""odometry"": 3, ""steering_feedback"": 3}",0.0,0.0,0.0,0.0,0.0,0.0
+ce89c6de310b-79e9c72086ec-s00000964,3,0.15000000000000002,0.15000000000000002,0.2,0.15000000000000002,"{""gnss"": null, ""imu"": 4, ""lidar"": 3, ""odometry"": 4, ""steering_feedback"": 4}",0.0,0.0,0.0,0.0,0.0,0.0
+ce89c6de310b-79e9c72086ec-s00000964,4,0.2,0.2,0.25,0.2,"{""gnss"": null, ""imu"": 5, ""lidar"": 5, ""odometry"": 5, ""steering_feedback"": 5}",0.0,0.0,0.0,0.0,0.0,0.0
+ce89c6de310b-79e9c72086ec-s00000964,5,0.25,0.25,0.3,0.25,"{""gnss"": null, ""imu"": 6, ""lidar"": 5, ""odometry"": 6, ""steering_feedback"": 6}",0.0,0.0,0.0,0.0,0.0,0.0
+ce89c6de310b-79e9c72086ec-s00000964,6,0.30000000000000004,0.30000000000000004,0.35000000000000003,0.30000000000000004,"{""gnss"": null, ""imu"": 7, ""lidar"": 7, ""odometry"": 7, ""steering_feedback"": 7}",0.0,0.0,0.0,0.0,0.0,0.0
+ce89c6de310b-79e9c72086ec-s00000964,7,0.35000000000000003,0.35000000000000003,0.4,0.35000000000000003,"{""gnss"": null, ""imu"": 8, ""lidar"": 7, ""odometry"": 8, ""steering_feedback"": 8}",0.0,0.0,0.0,0.0,0.0,0.0
+ce89c6de310b-79e9c72086ec-s00000964,8,0.4,0.4,0.45,0.4,"{""gnss"": null, ""imu"": 9, ""lidar"": 9, ""odometry"": 9, ""steering_feedback"": 9}",0.0,0.0,0.0,0.0,0.0,0.0
+ce89c6de310b-79e9c72086ec-s00000964,9,0.45,0.45,0.5,0.45,"{""gnss"": null, ""imu"": 10, ""lidar"": 9, ""odometry"": 10, ""steering_feedback"": 10}",0.0,0.0,0.0,0.0,0.0,0.0

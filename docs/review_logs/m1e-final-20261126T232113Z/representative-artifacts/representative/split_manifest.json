@@ -1,0 +1,39 @@
+{
+  "all_expected_partitioned": true,
+  "expected_episodes": 5,
+  "group_disjoint": true,
+  "group_partitions": {
+    "test": [
+      "a89bfdbd3d1b"
+    ],
+    "train": [
+      "26c3d7a8c368",
+      "294145a3cad8",
+      "3f8f70b57c4f"
+    ],
+    "val": [
+      "40fbce9b55f0"
+    ]
+  },
+  "group_policy": "scenario_group; geometry-matched variants stay together",
+  "pairwise_disjoint": true,
+  "partitioned_episodes": 5,
+  "scenario_groups": {
+    "26c3d7a8c368-4d53640d88e7-s00000950": "26c3d7a8c368",
+    "294145a3cad8-2b845bd79c01-s00000952": "294145a3cad8",
+    "3f8f70b57c4f-b2dfbe545598-s00000954": "3f8f70b57c4f",
+    "40fbce9b55f0-69d9aaad6a1e-s00000953": "40fbce9b55f0",
+    "a89bfdbd3d1b-4f1ca13540dc-s00000951": "a89bfdbd3d1b"
+  },
+  "test": [
+    "a89bfdbd3d1b-4f1ca13540dc-s00000951"
+  ],
+  "train": [
+    "26c3d7a8c368-4d53640d88e7-s00000950",
+    "294145a3cad8-2b845bd79c01-s00000952",
+    "3f8f70b57c4f-b2dfbe545598-s00000954"
+  ],
+  "val": [
+    "40fbce9b55f0-69d9aaad6a1e-s00000953"
+  ]
+}

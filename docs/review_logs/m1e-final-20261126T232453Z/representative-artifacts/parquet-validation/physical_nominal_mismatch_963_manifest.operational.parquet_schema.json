@@ -1,0 +1,86 @@
+{
+  "fields": [
+    {
+      "metadata": {},
+      "name": "episode_id",
+      "nullable": true,
+      "type": "string"
+    },
+    {
+      "metadata": {},
+      "name": "tick",
+      "nullable": true,
+      "type": "int64"
+    },
+    {
+      "metadata": {},
+      "name": "command_issue_time_s",
+      "nullable": true,
+      "type": "double"
+    },
+    {
+      "metadata": {},
+      "name": "command_application_start_s",
+      "nullable": true,
+      "type": "double"
+    },
+    {
+      "metadata": {},
+      "name": "command_application_end_s",
+      "nullable": true,
+      "type": "double"
+    },
+    {
+      "metadata": {},
+      "name": "estimator_decision_time_s",
+      "nullable": true,
+      "type": "double"
+    },
+    {
+      "metadata": {},
+      "name": "message_ids_used",
+      "nullable": true,
+      "type": "string"
+    },
+    {
+      "metadata": {},
+      "name": "command_estimate_x_m",
+      "nullable": true,
+      "type": "double"
+    },
+    {
+      "metadata": {},
+      "name": "command_estimate_y_m",
+      "nullable": true,
+      "type": "double"
+    },
+    {
+      "metadata": {},
+      "name": "command_estimate_psi_rad",
+      "nullable": true,
+      "type": "double"
+    },
+    {
+      "metadata": {},
+      "name": "command_estimate_v_m_s",
+      "nullable": true,
+      "type": "double"
+    },
+    {
+      "metadata": {},
+      "name": "intended_accel_m_s2",
+      "nullable": true,
+      "type": "double"
+    },
+    {
+      "metadata": {},
+      "name": "intended_steering_rad",
+      "nullable": true,
+      "type": "double"
+    }
+  ],
+  "schema": "episode_id: string\ntick: int64\ncommand_issue_time_s: double\ncommand_application_start_s: double\ncommand_application_end_s: double\nestimator_decision_time_s: double\nmessage_ids_used: string\ncommand_estimate_x_m: double\ncommand_estimate_y_m: double\ncommand_estimate_psi_rad: double\ncommand_estimate_v_m_s: double\nintended_accel_m_s2: double\nintended_steering_rad: double\n-- schema metadata --\npandas: '{\"index_columns\": [], \"column_indexes\": [], \"columns\": [{\"name\":' + 1906",
+  "schema_metadata": {
+    "pandas": "{\"index_columns\": [], \"column_indexes\": [], \"columns\": [{\"name\": \"episode_id\", \"field_name\": \"episode_id\", \"pandas_type\": \"unicode\", \"numpy_type\": \"object\", \"metadata\": null}, {\"name\": \"tick\", \"field_name\": \"tick\", \"pandas_type\": \"int64\", \"numpy_type\": \"Int64\", \"metadata\": null}, {\"name\": \"command_issue_time_s\", \"field_name\": \"command_issue_time_s\", \"pandas_type\": \"float64\", \"numpy_type\": \"float64\", \"metadata\": null}, {\"name\": \"command_application_start_s\", \"field_name\": \"command_application_start_s\", \"pandas_type\": \"float64\", \"numpy_type\": \"float64\", \"metadata\": null}, {\"name\": \"command_application_end_s\", \"field_name\": \"command_application_end_s\", \"pandas_type\": \"float64\", \"numpy_type\": \"float64\", \"metadata\": null}, {\"name\": \"estimator_decision_time_s\", \"field_name\": \"estimator_decision_time_s\", \"pandas_type\": \"float64\", \"numpy_type\": \"float64\", \"metadata\": null}, {\"name\": \"message_ids_used\", \"field_name\": \"message_ids_used\", \"pandas_type\": \"unicode\", \"numpy_type\": \"object\", \"metadata\": null}, {\"name\": \"command_estimate_x_m\", \"field_name\": \"command_estimate_x_m\", \"pandas_type\": \"float64\", \"numpy_type\": \"float64\", \"metadata\": null}, {\"name\": \"command_estimate_y_m\", \"field_name\": \"command_estimate_y_m\", \"pandas_type\": \"float64\", \"numpy_type\": \"float64\", \"metadata\": null}, {\"name\": \"command_estimate_psi_rad\", \"field_name\": \"command_estimate_psi_rad\", \"pandas_type\": \"float64\", \"numpy_type\": \"float64\", \"metadata\": null}, {\"name\": \"command_estimate_v_m_s\", \"field_name\": \"command_estimate_v_m_s\", \"pandas_type\": \"float64\", \"numpy_type\": \"float64\", \"metadata\": null}, {\"name\": \"intended_accel_m_s2\", \"field_name\": \"intended_accel_m_s2\", \"pandas_type\": \"float64\", \"numpy_type\": \"float64\", \"metadata\": null}, {\"name\": \"intended_steering_rad\", \"field_name\": \"intended_steering_rad\", \"pandas_type\": \"float64\", \"numpy_type\": \"float64\", \"metadata\": null}], \"attributes\": {}, \"creator\": {\"library\": \"pyarrow\", \"version\": \"22.0.0\"}, \"pandas_version\": \"2.1.3\"}"
+  }
+}

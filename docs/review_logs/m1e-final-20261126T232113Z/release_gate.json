@@ -1,0 +1,7 @@
+{
+  "schema_version": "m1e-release-gate/v1",
+  "run_id": "20261126T232113Z",
+  "status": "failed",
+  "error": "Release step 'm1e-representative-and-robustness-artifacts' failed with exit code 1; see /Users/user_1/pact/docs/review_logs/m1e-final-20261126T232113Z/m1e-representative-and-robustness-artifacts.log",
+  "log_directory": "/Users/user_1/pact/docs/review_logs/m1e-final-20261126T232113Z"
+}

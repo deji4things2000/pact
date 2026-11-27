@@ -13,3 +13,18 @@ def test_reproducible_nominal_episode(tmp_path):
     assert first == second
     assert (tmp_path / "run.csv").is_file()
     assert (tmp_path / "run.parquet").is_file()
+
+
+def test_rejects_nonintegral_horizon(tmp_path):
+    params = VehicleParams()
+    try:
+        run_episode(
+            straight_scenario(42),
+            params,
+            42,
+            duration_s=0.075,
+            export_prefix=tmp_path / "invalid",
+        )
+        raise AssertionError("nonintegral horizon accepted")
+    except ValueError:
+        pass

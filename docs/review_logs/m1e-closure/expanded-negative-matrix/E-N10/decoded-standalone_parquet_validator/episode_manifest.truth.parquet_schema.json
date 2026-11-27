@@ -1,0 +1,114 @@
+{
+  "fields": [
+    {
+      "metadata": {},
+      "name": "episode_id",
+      "nullable": true,
+      "type": "string"
+    },
+    {
+      "metadata": {},
+      "name": "scenario_group",
+      "nullable": true,
+      "type": "string"
+    },
+    {
+      "metadata": {},
+      "name": "config_fingerprint",
+      "nullable": true,
+      "type": "string"
+    },
+    {
+      "metadata": {},
+      "name": "tick",
+      "nullable": true,
+      "type": "int64"
+    },
+    {
+      "metadata": {},
+      "name": "scheduled",
+      "nullable": true,
+      "type": "bool"
+    },
+    {
+      "metadata": {},
+      "name": "channel_sequence",
+      "nullable": true,
+      "type": "int64"
+    },
+    {
+      "metadata": {},
+      "name": "freshness_age_s",
+      "nullable": true,
+      "type": "double"
+    },
+    {
+      "metadata": {},
+      "name": "timestamp_s",
+      "nullable": true,
+      "type": "double"
+    },
+    {
+      "metadata": {},
+      "name": "physical_time_s",
+      "nullable": true,
+      "type": "double"
+    },
+    {
+      "metadata": {},
+      "name": "dt_s",
+      "nullable": true,
+      "type": "double"
+    },
+    {
+      "metadata": {},
+      "name": "x_m",
+      "nullable": true,
+      "type": "double"
+    },
+    {
+      "metadata": {},
+      "name": "y_m",
+      "nullable": true,
+      "type": "double"
+    },
+    {
+      "metadata": {},
+      "name": "psi_rad",
+      "nullable": true,
+      "type": "double"
+    },
+    {
+      "metadata": {},
+      "name": "speed_m_s",
+      "nullable": true,
+      "type": "double"
+    },
+    {
+      "metadata": {},
+      "name": "actual_steering_rad",
+      "nullable": true,
+      "type": "double"
+    },
+    {
+      "metadata": {},
+      "name": "target_accel_m_s2",
+      "nullable": true,
+      "type": "double"
+    },
+    {
+      "metadata": {},
+      "name": "realized_accel_m_s2",
+      "nullable": true,
+      "type": "double"
+    },
+    {
+      "metadata": {},
+      "name": "terminal_reason",
+      "nullable": true,
+      "type": "string"
+    }
+  ],
+  "schema": "episode_id: string\nscenario_group: string\nconfig_fingerprint: string\ntick: int64\nscheduled: bool\nchannel_sequence: int64\nfreshness_age_s: double\ntimestamp_s: double\nphysical_time_s: double\ndt_s: double\nx_m: double\ny_m: double\npsi_rad: double\nspeed_m_s: double\nactual_steering_rad: double\ntarget_accel_m_s2: double\nrealized_accel_m_s2: double\nterminal_reason: string",
+  "schema_metadata": {}
+}

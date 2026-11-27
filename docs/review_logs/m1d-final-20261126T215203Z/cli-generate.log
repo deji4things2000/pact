@@ -1,0 +1,5 @@
+$ /opt/anaconda3/bin/python -m secure_robot_navigation.cli generate --config /var/folders/4n/06mch31d0cbcd74b39xf1v300000gp/T/m1d-release-sejxqq4p/experiment.yaml --episodes 10
+{
+  "episodes": 10,
+  "output": "/var/folders/4n/06mch31d0cbcd74b39xf1v300000gp/T/m1d-release-sejxqq4p/cli-output/generation_manifest.json"
+}

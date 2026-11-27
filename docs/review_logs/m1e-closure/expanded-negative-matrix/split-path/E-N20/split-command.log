@@ -1,0 +1,6 @@
+$ /opt/anaconda3/bin/python -m secure_robot_navigation.cli split --config /Users/user_1/pact/docs/review_logs/m1e-closure/expanded-negative-matrix/split-path/E-N20/release.yaml
+return_code=2
+usage: python -m secure_robot_navigation.cli [-h]
+                                             {simulate,generate,split,train,evaluate,benchmark,plot}
+                                             ...
+python -m secure_robot_navigation.cli: error: Oracle diagnostic episodes cannot enter operational splits

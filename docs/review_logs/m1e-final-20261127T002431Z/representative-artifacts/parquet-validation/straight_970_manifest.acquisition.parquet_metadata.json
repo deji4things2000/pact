@@ -1,0 +1,575 @@
+{
+  "created_by": "parquet-cpp-arrow version 22.0.0",
+  "file": "/Users/user_1/pact/docs/review_logs/m1e-final-20261127T002431Z/representative-artifacts/representative/straight_970.acquisition.parquet",
+  "format_version": "2.6",
+  "num_columns": 28,
+  "num_row_groups": 1,
+  "num_rows": 990,
+  "row_groups": [
+    {
+      "columns": [
+        {
+          "compressed_size_bytes": 174,
+          "compression": "SNAPPY",
+          "encodings": [
+            "PLAIN",
+            "RLE",
+            "RLE_DICTIONARY"
+          ],
+          "has_statistics": true,
+          "logical_type": "string",
+          "path": "channel",
+          "physical_type": "BYTE_ARRAY",
+          "statistics": {
+            "distinct_count": null,
+            "max": "'steering_feedback'",
+            "min": "'gnss'",
+            "null_count": 0
+          },
+          "uncompressed_size_bytes": 503
+        },
+        {
+          "compressed_size_bytes": 1700,
+          "compression": "SNAPPY",
+          "encodings": [
+            "PLAIN",
+            "RLE",
+            "RLE_DICTIONARY"
+          ],
+          "has_statistics": true,
+          "logical_type": "int64",
+          "path": "sequence",
+          "physical_type": "INT64",
+          "statistics": {
+            "distinct_count": null,
+            "max": "198",
+            "min": "1",
+            "null_count": 0
+          },
+          "uncompressed_size_bytes": 2669
+        },
+        {
+          "compressed_size_bytes": 1734,
+          "compression": "SNAPPY",
+          "encodings": [
+            "PLAIN",
+            "RLE",
+            "RLE_DICTIONARY"
+          ],
+          "has_statistics": true,
+          "logical_type": "double",
+          "path": "measurement_time_s",
+          "physical_type": "DOUBLE",
+          "statistics": {
+            "distinct_count": null,
+            "max": "9.850000000000001",
+            "min": "-0.0",
+            "null_count": 0
+          },
+          "uncompressed_size_bytes": 2669
+        },
+        {
+          "compressed_size_bytes": 1734,
+          "compression": "SNAPPY",
+          "encodings": [
+            "PLAIN",
+            "RLE",
+            "RLE_DICTIONARY"
+          ],
+          "has_statistics": true,
+          "logical_type": "double",
+          "path": "arrival_time_s",
+          "physical_type": "DOUBLE",
+          "statistics": {
+            "distinct_count": null,
+            "max": "9.850000000000001",
+            "min": "-0.0",
+            "null_count": 0
+          },
+          "uncompressed_size_bytes": 2669
+        },
+        {
+          "compressed_size_bytes": 60,
+          "compression": "SNAPPY",
+          "encodings": [
+            "RLE",
+            "PLAIN"
+          ],
+          "has_statistics": true,
+          "logical_type": "bool",
+          "path": "valid",
+          "physical_type": "BOOLEAN",
+          "statistics": {
+            "distinct_count": null,
+            "max": "True",
+            "min": "False",
+            "null_count": 0
+          },
+          "uncompressed_size_bytes": 168
+        },
+        {
+          "compressed_size_bytes": 1009,
+          "compression": "SNAPPY",
+          "encodings": [
+            "PLAIN",
+            "RLE",
+            "RLE_DICTIONARY"
+          ],
+          "has_statistics": true,
+          "logical_type": "struct<gnss_x_m: double, gnss_y_m: double, imu_accel_m_s2: double, imu_yaw_rate_rad_s: double, lidar_ranges: list<element: double>, odometry_steering_rad: double, steering_feedback_rad: double, wheel_distance_m: double, wheel_speed_m_s: double>",
+          "path": "values.gnss_x_m",
+          "physical_type": "DOUBLE",
+          "statistics": {
+            "distinct_count": null,
+            "max": "8.658752661201069",
+            "min": "-0.024961655620464138",
+            "null_count": 891
+          },
+          "uncompressed_size_bytes": 1246
+        },
+        {
+          "compressed_size_bytes": 1009,
+          "compression": "SNAPPY",
+          "encodings": [
+            "PLAIN",
+            "RLE",
+            "RLE_DICTIONARY"
+          ],
+          "has_statistics": true,
+          "logical_type": "struct<gnss_x_m: double, gnss_y_m: double, imu_accel_m_s2: double, imu_yaw_rate_rad_s: double, lidar_ranges: list<element: double>, odometry_steering_rad: double, steering_feedback_rad: double, wheel_distance_m: double, wheel_speed_m_s: double>",
+          "path": "values.gnss_y_m",
+          "physical_type": "DOUBLE",
+          "statistics": {
+            "distinct_count": null,
+            "max": "0.12020438627502586",
+            "min": "-0.09512458463467371",
+            "null_count": 891
+          },
+          "uncompressed_size_bytes": 1246
+        },
+        {
+          "compressed_size_bytes": 1905,
+          "compression": "SNAPPY",
+          "encodings": [
+            "PLAIN",
+            "RLE",
+            "RLE_DICTIONARY"
+          ],
+          "has_statistics": true,
+          "logical_type": "struct<gnss_x_m: double, gnss_y_m: double, imu_accel_m_s2: double, imu_yaw_rate_rad_s: double, lidar_ranges: list<element: double>, odometry_steering_rad: double, steering_feedback_rad: double, wheel_distance_m: double, wheel_speed_m_s: double>",
+          "path": "values.imu_accel_m_s2",
+          "physical_type": "DOUBLE",
+          "statistics": {
+            "distinct_count": null,
+            "max": "1.0919745242288736",
+            "min": "-0.5712105615337754",
+            "null_count": 792
+          },
+          "uncompressed_size_bytes": 2124
+        },
+        {
+          "compressed_size_bytes": 1905,
+          "compression": "SNAPPY",
+          "encodings": [
+            "PLAIN",
+            "RLE",
+            "RLE_DICTIONARY"
+          ],
+          "has_statistics": true,
+          "logical_type": "struct<gnss_x_m: double, gnss_y_m: double, imu_accel_m_s2: double, imu_yaw_rate_rad_s: double, lidar_ranges: list<element: double>, odometry_steering_rad: double, steering_feedback_rad: double, wheel_distance_m: double, wheel_speed_m_s: double>",
+          "path": "values.imu_yaw_rate_rad_s",
+          "physical_type": "DOUBLE",
+          "statistics": {
+            "distinct_count": null,
+            "max": "0.20351765402756172",
+            "min": "-0.07431849117027234",
+            "null_count": 792
+          },
+          "uncompressed_size_bytes": 2124
+        },
+        {
+          "compressed_size_bytes": 18769,
+          "compression": "SNAPPY",
+          "encodings": [
+            "PLAIN",
+            "RLE",
+            "RLE_DICTIONARY"
+          ],
+          "has_statistics": true,
+          "logical_type": "struct<gnss_x_m: double, gnss_y_m: double, imu_accel_m_s2: double, imu_yaw_rate_rad_s: double, lidar_ranges: list<element: double>, odometry_steering_rad: double, steering_feedback_rad: double, wheel_distance_m: double, wheel_speed_m_s: double>",
+          "path": "values.lidar_ranges.list.element",
+          "physical_type": "DOUBLE",
+          "statistics": {
+            "distinct_count": null,
+            "max": "8.0",
+            "min": "7.932667004668547",
+            "null_count": 891
+          },
+          "uncompressed_size_bytes": 19822
+        },
+        {
+          "compressed_size_bytes": 1901,
+          "compression": "SNAPPY",
+          "encodings": [
+            "PLAIN",
+            "RLE",
+            "RLE_DICTIONARY"
+          ],
+          "has_statistics": true,
+          "logical_type": "struct<gnss_x_m: double, gnss_y_m: double, imu_accel_m_s2: double, imu_yaw_rate_rad_s: double, lidar_ranges: list<element: double>, odometry_steering_rad: double, steering_feedback_rad: double, wheel_distance_m: double, wheel_speed_m_s: double>",
+          "path": "values.odometry_steering_rad",
+          "physical_type": "DOUBLE",
+          "statistics": {
+            "distinct_count": null,
+            "max": "0.11675604896248781",
+            "min": "-0.018794615545205933",
+            "null_count": 792
+          },
+          "uncompressed_size_bytes": 2124
+        },
+        {
+          "compressed_size_bytes": 1901,
+          "compression": "SNAPPY",
+          "encodings": [
+            "PLAIN",
+            "RLE",
+            "RLE_DICTIONARY"
+          ],
+          "has_statistics": true,
+          "logical_type": "struct<gnss_x_m: double, gnss_y_m: double, imu_accel_m_s2: double, imu_yaw_rate_rad_s: double, lidar_ranges: list<element: double>, odometry_steering_rad: double, steering_feedback_rad: double, wheel_distance_m: double, wheel_speed_m_s: double>",
+          "path": "values.steering_feedback_rad",
+          "physical_type": "DOUBLE",
+          "statistics": {
+            "distinct_count": null,
+            "max": "0.11675604896248781",
+            "min": "-0.018794615545205933",
+            "null_count": 792
+          },
+          "uncompressed_size_bytes": 2124
+        },
+        {
+          "compressed_size_bytes": 1895,
+          "compression": "SNAPPY",
+          "encodings": [
+            "PLAIN",
+            "RLE",
+            "RLE_DICTIONARY"
+          ],
+          "has_statistics": true,
+          "logical_type": "struct<gnss_x_m: double, gnss_y_m: double, imu_accel_m_s2: double, imu_yaw_rate_rad_s: double, lidar_ranges: list<element: double>, odometry_steering_rad: double, steering_feedback_rad: double, wheel_distance_m: double, wheel_speed_m_s: double>",
+          "path": "values.wheel_distance_m",
+          "physical_type": "DOUBLE",
+          "statistics": {
+            "distinct_count": null,
+            "max": "0.04999999998051063",
+            "min": "-0.0",
+            "null_count": 792
+          },
+          "uncompressed_size_bytes": 2124
+        },
+        {
+          "compressed_size_bytes": 1905,
+          "compression": "SNAPPY",
+          "encodings": [
+            "PLAIN",
+            "RLE",
+            "RLE_DICTIONARY"
+          ],
+          "has_statistics": true,
+          "logical_type": "struct<gnss_x_m: double, gnss_y_m: double, imu_accel_m_s2: double, imu_yaw_rate_rad_s: double, lidar_ranges: list<element: double>, odometry_steering_rad: double, steering_feedback_rad: double, wheel_distance_m: double, wheel_speed_m_s: double>",
+          "path": "values.wheel_speed_m_s",
+          "physical_type": "DOUBLE",
+          "statistics": {
+            "distinct_count": null,
+            "max": "1.0531448824590075",
+            "min": "-0.00522719197541155",
+            "null_count": 792
+          },
+          "uncompressed_size_bytes": 2124
+        },
+        {
+          "compressed_size_bytes": 86,
+          "compression": "SNAPPY",
+          "encodings": [
+            "PLAIN",
+            "RLE",
+            "RLE_DICTIONARY"
+          ],
+          "has_statistics": true,
+          "logical_type": "struct<gnss_x_m: string, gnss_y_m: string, imu_accel_m_s2: string, imu_yaw_rate_rad_s: string, lidar_ranges: string, odometry_steering_rad: string, steering_feedback_rad: string, wheel_distance_m: string, wheel_speed_m_s: string>",
+          "path": "units.gnss_x_m",
+          "physical_type": "BYTE_ARRAY",
+          "statistics": {
+            "distinct_count": null,
+            "max": "'m'",
+            "min": "'m'",
+            "null_count": 792
+          },
+          "uncompressed_size_bytes": 309
+        },
+        {
+          "compressed_size_bytes": 86,
+          "compression": "SNAPPY",
+          "encodings": [
+            "PLAIN",
+            "RLE",
+            "RLE_DICTIONARY"
+          ],
+          "has_statistics": true,
+          "logical_type": "struct<gnss_x_m: string, gnss_y_m: string, imu_accel_m_s2: string, imu_yaw_rate_rad_s: string, lidar_ranges: string, odometry_steering_rad: string, steering_feedback_rad: string, wheel_distance_m: string, wheel_speed_m_s: string>",
+          "path": "units.gnss_y_m",
+          "physical_type": "BYTE_ARRAY",
+          "statistics": {
+            "distinct_count": null,
+            "max": "'m'",
+            "min": "'m'",
+            "null_count": 792
+          },
+          "uncompressed_size_bytes": 309
+        },
+        {
+          "compressed_size_bytes": 95,
+          "compression": "SNAPPY",
+          "encodings": [
+            "PLAIN",
+            "RLE",
+            "RLE_DICTIONARY"
+          ],
+          "has_statistics": true,
+          "logical_type": "struct<gnss_x_m: string, gnss_y_m: string, imu_accel_m_s2: string, imu_yaw_rate_rad_s: string, lidar_ranges: string, odometry_steering_rad: string, steering_feedback_rad: string, wheel_distance_m: string, wheel_speed_m_s: string>",
+          "path": "units.imu_accel_m_s2",
+          "physical_type": "BYTE_ARRAY",
+          "statistics": {
+            "distinct_count": null,
+            "max": "'m/s2'",
+            "min": "'m/s2'",
+            "null_count": 792
+          },
+          "uncompressed_size_bytes": 318
+        },
+        {
+          "compressed_size_bytes": 98,
+          "compression": "SNAPPY",
+          "encodings": [
+            "PLAIN",
+            "RLE",
+            "RLE_DICTIONARY"
+          ],
+          "has_statistics": true,
+          "logical_type": "struct<gnss_x_m: string, gnss_y_m: string, imu_accel_m_s2: string, imu_yaw_rate_rad_s: string, lidar_ranges: string, odometry_steering_rad: string, steering_feedback_rad: string, wheel_distance_m: string, wheel_speed_m_s: string>",
+          "path": "units.imu_yaw_rate_rad_s",
+          "physical_type": "BYTE_ARRAY",
+          "statistics": {
+            "distinct_count": null,
+            "max": "'rad/s'",
+            "min": "'rad/s'",
+            "null_count": 792
+          },
+          "uncompressed_size_bytes": 321
+        },
+        {
+          "compressed_size_bytes": 86,
+          "compression": "SNAPPY",
+          "encodings": [
+            "PLAIN",
+            "RLE",
+            "RLE_DICTIONARY"
+          ],
+          "has_statistics": true,
+          "logical_type": "struct<gnss_x_m: string, gnss_y_m: string, imu_accel_m_s2: string, imu_yaw_rate_rad_s: string, lidar_ranges: string, odometry_steering_rad: string, steering_feedback_rad: string, wheel_distance_m: string, wheel_speed_m_s: string>",
+          "path": "units.lidar_ranges",
+          "physical_type": "BYTE_ARRAY",
+          "statistics": {
+            "distinct_count": null,
+            "max": "'m'",
+            "min": "'m'",
+            "null_count": 792
+          },
+          "uncompressed_size_bytes": 309
+        },
+        {
+          "compressed_size_bytes": 92,
+          "compression": "SNAPPY",
+          "encodings": [
+            "PLAIN",
+            "RLE",
+            "RLE_DICTIONARY"
+          ],
+          "has_statistics": true,
+          "logical_type": "struct<gnss_x_m: string, gnss_y_m: string, imu_accel_m_s2: string, imu_yaw_rate_rad_s: string, lidar_ranges: string, odometry_steering_rad: string, steering_feedback_rad: string, wheel_distance_m: string, wheel_speed_m_s: string>",
+          "path": "units.odometry_steering_rad",
+          "physical_type": "BYTE_ARRAY",
+          "statistics": {
+            "distinct_count": null,
+            "max": "'rad'",
+            "min": "'rad'",
+            "null_count": 792
+          },
+          "uncompressed_size_bytes": 315
+        },
+        {
+          "compressed_size_bytes": 92,
+          "compression": "SNAPPY",
+          "encodings": [
+            "PLAIN",
+            "RLE",
+            "RLE_DICTIONARY"
+          ],
+          "has_statistics": true,
+          "logical_type": "struct<gnss_x_m: string, gnss_y_m: string, imu_accel_m_s2: string, imu_yaw_rate_rad_s: string, lidar_ranges: string, odometry_steering_rad: string, steering_feedback_rad: string, wheel_distance_m: string, wheel_speed_m_s: string>",
+          "path": "units.steering_feedback_rad",
+          "physical_type": "BYTE_ARRAY",
+          "statistics": {
+            "distinct_count": null,
+            "max": "'rad'",
+            "min": "'rad'",
+            "null_count": 792
+          },
+          "uncompressed_size_bytes": 315
+        },
+        {
+          "compressed_size_bytes": 86,
+          "compression": "SNAPPY",
+          "encodings": [
+            "PLAIN",
+            "RLE",
+            "RLE_DICTIONARY"
+          ],
+          "has_statistics": true,
+          "logical_type": "struct<gnss_x_m: string, gnss_y_m: string, imu_accel_m_s2: string, imu_yaw_rate_rad_s: string, lidar_ranges: string, odometry_steering_rad: string, steering_feedback_rad: string, wheel_distance_m: string, wheel_speed_m_s: string>",
+          "path": "units.wheel_distance_m",
+          "physical_type": "BYTE_ARRAY",
+          "statistics": {
+            "distinct_count": null,
+            "max": "'m'",
+            "min": "'m'",
+            "null_count": 792
+          },
+          "uncompressed_size_bytes": 309
+        },
+        {
+          "compressed_size_bytes": 92,
+          "compression": "SNAPPY",
+          "encodings": [
+            "PLAIN",
+            "RLE",
+            "RLE_DICTIONARY"
+          ],
+          "has_statistics": true,
+          "logical_type": "struct<gnss_x_m: string, gnss_y_m: string, imu_accel_m_s2: string, imu_yaw_rate_rad_s: string, lidar_ranges: string, odometry_steering_rad: string, steering_feedback_rad: string, wheel_distance_m: string, wheel_speed_m_s: string>",
+          "path": "units.wheel_speed_m_s",
+          "physical_type": "BYTE_ARRAY",
+          "statistics": {
+            "distinct_count": null,
+            "max": "'m/s'",
+            "min": "'m/s'",
+            "null_count": 792
+          },
+          "uncompressed_size_bytes": 315
+        },
+        {
+          "compressed_size_bytes": 60,
+          "compression": "SNAPPY",
+          "encodings": [
+            "RLE",
+            "PLAIN"
+          ],
+          "has_statistics": true,
+          "logical_type": "bool",
+          "path": "scheduled",
+          "physical_type": "BOOLEAN",
+          "statistics": {
+            "distinct_count": null,
+            "max": "True",
+            "min": "False",
+            "null_count": 0
+          },
+          "uncompressed_size_bytes": 168
+        },
+        {
+          "compressed_size_bytes": 54,
+          "compression": "SNAPPY",
+          "encodings": [
+            "RLE",
+            "PLAIN"
+          ],
+          "has_statistics": true,
+          "logical_type": "bool",
+          "path": "dropped",
+          "physical_type": "BOOLEAN",
+          "statistics": {
+            "distinct_count": null,
+            "max": "False",
+            "min": "False",
+            "null_count": 0
+          },
+          "uncompressed_size_bytes": 168
+        },
+        {
+          "compressed_size_bytes": 110,
+          "compression": "SNAPPY",
+          "encodings": [
+            "PLAIN",
+            "RLE",
+            "RLE_DICTIONARY"
+          ],
+          "has_statistics": true,
+          "logical_type": "string",
+          "path": "status",
+          "physical_type": "BYTE_ARRAY",
+          "statistics": {
+            "distinct_count": null,
+            "max": "'not_due'",
+            "min": "'acquired'",
+            "null_count": 0
+          },
+          "uncompressed_size_bytes": 215
+        },
+        {
+          "compressed_size_bytes": 166,
+          "compression": "SNAPPY",
+          "encodings": [
+            "PLAIN",
+            "RLE",
+            "RLE_DICTIONARY"
+          ],
+          "has_statistics": true,
+          "logical_type": "string",
+          "path": "episode_id",
+          "physical_type": "BYTE_ARRAY",
+          "statistics": {
+            "distinct_count": null,
+            "max": "'cfa0cf8b2ac0-f154072b4b3b-s00000970'",
+            "min": "'cfa0cf8b2ac0-f154072b4b3b-s00000970'",
+            "null_count": 0
+          },
+          "uncompressed_size_bytes": 162
+        },
+        {
+          "compressed_size_bytes": 1698,
+          "compression": "SNAPPY",
+          "encodings": [
+            "PLAIN",
+            "RLE",
+            "RLE_DICTIONARY"
+          ],
+          "has_statistics": true,
+          "logical_type": "int64",
+          "path": "tick",
+          "physical_type": "INT64",
+          "statistics": {
+            "distinct_count": null,
+            "max": "197",
+            "min": "0",
+            "null_count": 0
+          },
+          "uncompressed_size_bytes": 2669
+        }
+      ],
+      "index": 0,
+      "num_rows": 990,
+      "total_byte_size": 49938
+    }
+  ],
+  "serialized_size": 9925
+}

@@ -1,0 +1,20 @@
+[
+  {
+    "episode_id": "77c9283490a8-2c494f3886d7-s00000050",
+    "seed": 50,
+    "manifest_path": "/Users/user_1/pact/docs/review_logs/m1e-closure/expanded-negative-matrix/split-path/E-N21/episode-straight_manifest.json",
+    "scenario_group": "77c9283490a8"
+  },
+  {
+    "episode_id": "25ad3728daea-03ecc1c86fb1-s00000051",
+    "seed": 51,
+    "manifest_path": "/Users/user_1/pact/docs/review_logs/m1e-closure/expanded-negative-matrix/split-path/E-N21/episode-curved_manifest.json",
+    "scenario_group": "25ad3728daea"
+  },
+  {
+    "episode_id": "294145a3cad8-cbdf3b114068-s00000052",
+    "seed": 52,
+    "manifest_path": "/Users/user_1/pact/docs/review_logs/m1e-closure/expanded-negative-matrix/split-path/E-N21/episode-intersection_manifest.json",
+    "scenario_group": "294145a3cad8"
+  }
+]

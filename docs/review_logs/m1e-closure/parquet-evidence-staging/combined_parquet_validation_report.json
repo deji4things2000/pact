@@ -1,0 +1,477 @@
+{
+  "schema_version": "m1e-parquet-closure/v1",
+  "status": "passed",
+  "episodes_validated": 20,
+  "tables_validated": 80,
+  "artifact_count": 160,
+  "float_comparison_tolerance": {
+    "absolute": 1e-12,
+    "relative": 1e-12
+  },
+  "comparison_totals": {
+    "column_comparison_records": 2080,
+    "top_level_fields_compared": 184420,
+    "nested_array_elements_compared": 59364,
+    "exact_matches": 344115,
+    "mismatches": 0,
+    "null_mask_mismatches": 0,
+    "maximum_absolute_numeric_discrepancy": 0.0,
+    "maximum_relative_numeric_discrepancy": 0.0
+  },
+  "sources": [
+    {
+      "kind": "fresh_cli_generated",
+      "episodes": 10,
+      "seeds": "700-709",
+      "classification": "short CLI smoke evidence"
+    },
+    {
+      "kind": "reused_representative_and_robustness",
+      "episodes": 10,
+      "seeds": "960-964 and 970-974",
+      "classification": "existing data revalidated locally; not new trials"
+    }
+  ],
+  "episodes": [
+    {
+      "source_kind": "fresh_cli_generated",
+      "episode_id": "5fc080f5694c-45a208e7d4de-s00000700",
+      "status": "passed",
+      "semantic_validation": {
+        "causal_checks_passed": true,
+        "command_intervals_checked": 2,
+        "freshness_states_checked": 15,
+        "lidar_acquisition_scans": 2,
+        "lidar_operational_scans": 3,
+        "observation_rows": 3,
+        "observation_timeline_complete": true,
+        "sensor_sequence_references": 28
+      },
+      "manifest": "/Users/user_1/pact/docs/review_logs/m1e-final-20261127T002431Z/cli-output/episode_straight_700_manifest.json",
+      "table_rows": {
+        "acquisition": 15,
+        "observations": 3,
+        "operational": 2,
+        "truth": 3
+      }
+    },
+    {
+      "source_kind": "fresh_cli_generated",
+      "episode_id": "2743cc4bb12c-27d986c043ea-s00000701",
+      "status": "passed",
+      "semantic_validation": {
+        "causal_checks_passed": true,
+        "command_intervals_checked": 2,
+        "freshness_states_checked": 15,
+        "lidar_acquisition_scans": 2,
+        "lidar_operational_scans": 3,
+        "observation_rows": 3,
+        "observation_timeline_complete": true,
+        "sensor_sequence_references": 28
+      },
+      "manifest": "/Users/user_1/pact/docs/review_logs/m1e-final-20261127T002431Z/cli-output/episode_straight_701_manifest.json",
+      "table_rows": {
+        "acquisition": 15,
+        "observations": 3,
+        "operational": 2,
+        "truth": 3
+      }
+    },
+    {
+      "source_kind": "fresh_cli_generated",
+      "episode_id": "81f73868d0d7-aefa044e5754-s00000702",
+      "status": "passed",
+      "semantic_validation": {
+        "causal_checks_passed": true,
+        "command_intervals_checked": 2,
+        "freshness_states_checked": 15,
+        "lidar_acquisition_scans": 2,
+        "lidar_operational_scans": 3,
+        "observation_rows": 3,
+        "observation_timeline_complete": true,
+        "sensor_sequence_references": 28
+      },
+      "manifest": "/Users/user_1/pact/docs/review_logs/m1e-final-20261127T002431Z/cli-output/episode_straight_702_manifest.json",
+      "table_rows": {
+        "acquisition": 15,
+        "observations": 3,
+        "operational": 2,
+        "truth": 3
+      }
+    },
+    {
+      "source_kind": "fresh_cli_generated",
+      "episode_id": "ae15f66cef5b-b2ba882d5ca8-s00000703",
+      "status": "passed",
+      "semantic_validation": {
+        "causal_checks_passed": true,
+        "command_intervals_checked": 2,
+        "freshness_states_checked": 15,
+        "lidar_acquisition_scans": 2,
+        "lidar_operational_scans": 3,
+        "observation_rows": 3,
+        "observation_timeline_complete": true,
+        "sensor_sequence_references": 28
+      },
+      "manifest": "/Users/user_1/pact/docs/review_logs/m1e-final-20261127T002431Z/cli-output/episode_straight_703_manifest.json",
+      "table_rows": {
+        "acquisition": 15,
+        "observations": 3,
+        "operational": 2,
+        "truth": 3
+      }
+    },
+    {
+      "source_kind": "fresh_cli_generated",
+      "episode_id": "183a74d21dab-a81387e350bd-s00000704",
+      "status": "passed",
+      "semantic_validation": {
+        "causal_checks_passed": true,
+        "command_intervals_checked": 2,
+        "freshness_states_checked": 15,
+        "lidar_acquisition_scans": 2,
+        "lidar_operational_scans": 3,
+        "observation_rows": 3,
+        "observation_timeline_complete": true,
+        "sensor_sequence_references": 28
+      },
+      "manifest": "/Users/user_1/pact/docs/review_logs/m1e-final-20261127T002431Z/cli-output/episode_straight_704_manifest.json",
+      "table_rows": {
+        "acquisition": 15,
+        "observations": 3,
+        "operational": 2,
+        "truth": 3
+      }
+    },
+    {
+      "source_kind": "fresh_cli_generated",
+      "episode_id": "749d73ab5f2d-1f1453d43bc8-s00000705",
+      "status": "passed",
+      "semantic_validation": {
+        "causal_checks_passed": true,
+        "command_intervals_checked": 2,
+        "freshness_states_checked": 15,
+        "lidar_acquisition_scans": 2,
+        "lidar_operational_scans": 3,
+        "observation_rows": 3,
+        "observation_timeline_complete": true,
+        "sensor_sequence_references": 28
+      },
+      "manifest": "/Users/user_1/pact/docs/review_logs/m1e-final-20261127T002431Z/cli-output/episode_straight_705_manifest.json",
+      "table_rows": {
+        "acquisition": 15,
+        "observations": 3,
+        "operational": 2,
+        "truth": 3
+      }
+    },
+    {
+      "source_kind": "fresh_cli_generated",
+      "episode_id": "6da62be26934-35009b236902-s00000706",
+      "status": "passed",
+      "semantic_validation": {
+        "causal_checks_passed": true,
+        "command_intervals_checked": 2,
+        "freshness_states_checked": 15,
+        "lidar_acquisition_scans": 2,
+        "lidar_operational_scans": 3,
+        "observation_rows": 3,
+        "observation_timeline_complete": true,
+        "sensor_sequence_references": 28
+      },
+      "manifest": "/Users/user_1/pact/docs/review_logs/m1e-final-20261127T002431Z/cli-output/episode_straight_706_manifest.json",
+      "table_rows": {
+        "acquisition": 15,
+        "observations": 3,
+        "operational": 2,
+        "truth": 3
+      }
+    },
+    {
+      "source_kind": "fresh_cli_generated",
+      "episode_id": "74ccf80a4532-b61aa11315e4-s00000707",
+      "status": "passed",
+      "semantic_validation": {
+        "causal_checks_passed": true,
+        "command_intervals_checked": 2,
+        "freshness_states_checked": 15,
+        "lidar_acquisition_scans": 2,
+        "lidar_operational_scans": 3,
+        "observation_rows": 3,
+        "observation_timeline_complete": true,
+        "sensor_sequence_references": 28
+      },
+      "manifest": "/Users/user_1/pact/docs/review_logs/m1e-final-20261127T002431Z/cli-output/episode_straight_707_manifest.json",
+      "table_rows": {
+        "acquisition": 15,
+        "observations": 3,
+        "operational": 2,
+        "truth": 3
+      }
+    },
+    {
+      "source_kind": "fresh_cli_generated",
+      "episode_id": "dcb818d8b998-b8e716536fdb-s00000708",
+      "status": "passed",
+      "semantic_validation": {
+        "causal_checks_passed": true,
+        "command_intervals_checked": 2,
+        "freshness_states_checked": 15,
+        "lidar_acquisition_scans": 2,
+        "lidar_operational_scans": 3,
+        "observation_rows": 3,
+        "observation_timeline_complete": true,
+        "sensor_sequence_references": 28
+      },
+      "manifest": "/Users/user_1/pact/docs/review_logs/m1e-final-20261127T002431Z/cli-output/episode_straight_708_manifest.json",
+      "table_rows": {
+        "acquisition": 15,
+        "observations": 3,
+        "operational": 2,
+        "truth": 3
+      }
+    },
+    {
+      "source_kind": "fresh_cli_generated",
+      "episode_id": "b0f1d10ae03a-85c2f516fb4d-s00000709",
+      "status": "passed",
+      "semantic_validation": {
+        "causal_checks_passed": true,
+        "command_intervals_checked": 2,
+        "freshness_states_checked": 15,
+        "lidar_acquisition_scans": 2,
+        "lidar_operational_scans": 3,
+        "observation_rows": 3,
+        "observation_timeline_complete": true,
+        "sensor_sequence_references": 28
+      },
+      "manifest": "/Users/user_1/pact/docs/review_logs/m1e-final-20261127T002431Z/cli-output/episode_straight_709_manifest.json",
+      "table_rows": {
+        "acquisition": 15,
+        "observations": 3,
+        "operational": 2,
+        "truth": 3
+      }
+    },
+    {
+      "source_kind": "reused_representative_and_robustness",
+      "episode_id": "5309e59eed2a-753b397e80f1-s00000973",
+      "status": "passed",
+      "semantic_validation": {
+        "causal_checks_passed": true,
+        "command_intervals_checked": 159,
+        "freshness_states_checked": 800,
+        "lidar_acquisition_scans": 80,
+        "lidar_operational_scans": 160,
+        "observation_rows": 160,
+        "observation_timeline_complete": true,
+        "sensor_sequence_references": 1440
+      },
+      "manifest": "/Users/user_1/pact/docs/review_logs/m1e-final-20261127T002431Z/representative-artifacts/representative/corridor_973_manifest.json",
+      "table_rows": {
+        "acquisition": 800,
+        "observations": 160,
+        "operational": 159,
+        "truth": 160
+      }
+    },
+    {
+      "source_kind": "reused_representative_and_robustness",
+      "episode_id": "caa9e9b017b7-0dde20719fca-s00000971",
+      "status": "passed",
+      "semantic_validation": {
+        "causal_checks_passed": true,
+        "command_intervals_checked": 103,
+        "freshness_states_checked": 520,
+        "lidar_acquisition_scans": 52,
+        "lidar_operational_scans": 104,
+        "observation_rows": 104,
+        "observation_timeline_complete": true,
+        "sensor_sequence_references": 936
+      },
+      "manifest": "/Users/user_1/pact/docs/review_logs/m1e-final-20261127T002431Z/representative-artifacts/representative/curved_971_manifest.json",
+      "table_rows": {
+        "acquisition": 520,
+        "observations": 104,
+        "operational": 103,
+        "truth": 104
+      }
+    },
+    {
+      "source_kind": "reused_representative_and_robustness",
+      "episode_id": "e7d6c38d86a6-1f1eb5c331a2-s00000972",
+      "status": "passed",
+      "semantic_validation": {
+        "causal_checks_passed": true,
+        "command_intervals_checked": 165,
+        "freshness_states_checked": 830,
+        "lidar_acquisition_scans": 83,
+        "lidar_operational_scans": 166,
+        "observation_rows": 166,
+        "observation_timeline_complete": true,
+        "sensor_sequence_references": 1494
+      },
+      "manifest": "/Users/user_1/pact/docs/review_logs/m1e-final-20261127T002431Z/representative-artifacts/representative/intersection_972_manifest.json",
+      "table_rows": {
+        "acquisition": 830,
+        "observations": 166,
+        "operational": 165,
+        "truth": 166
+      }
+    },
+    {
+      "source_kind": "reused_representative_and_robustness",
+      "episode_id": "3f8f70b57c4f-20d0d21ce10c-s00000974",
+      "status": "passed",
+      "semantic_validation": {
+        "causal_checks_passed": true,
+        "command_intervals_checked": 186,
+        "freshness_states_checked": 935,
+        "lidar_acquisition_scans": 94,
+        "lidar_operational_scans": 187,
+        "observation_rows": 187,
+        "observation_timeline_complete": true,
+        "sensor_sequence_references": 1684
+      },
+      "manifest": "/Users/user_1/pact/docs/review_logs/m1e-final-20261127T002431Z/representative-artifacts/representative/obstacle_974_manifest.json",
+      "table_rows": {
+        "acquisition": 935,
+        "observations": 187,
+        "operational": 186,
+        "truth": 187
+      }
+    },
+    {
+      "source_kind": "reused_representative_and_robustness",
+      "episode_id": "cfa0cf8b2ac0-f154072b4b3b-s00000970",
+      "status": "passed",
+      "semantic_validation": {
+        "causal_checks_passed": true,
+        "command_intervals_checked": 197,
+        "freshness_states_checked": 990,
+        "lidar_acquisition_scans": 99,
+        "lidar_operational_scans": 198,
+        "observation_rows": 198,
+        "observation_timeline_complete": true,
+        "sensor_sequence_references": 1782
+      },
+      "manifest": "/Users/user_1/pact/docs/review_logs/m1e-final-20261127T002431Z/representative-artifacts/representative/straight_970_manifest.json",
+      "table_rows": {
+        "acquisition": 990,
+        "observations": 198,
+        "operational": 197,
+        "truth": 198
+      }
+    },
+    {
+      "source_kind": "reused_representative_and_robustness",
+      "episode_id": "4c97a299be45-db7767fd6d1b-s00000961",
+      "status": "passed",
+      "semantic_validation": {
+        "causal_checks_passed": true,
+        "command_intervals_checked": 119,
+        "freshness_states_checked": 600,
+        "lidar_acquisition_scans": 0,
+        "lidar_operational_scans": 0,
+        "observation_rows": 120,
+        "observation_timeline_complete": true,
+        "sensor_sequence_references": 900
+      },
+      "manifest": "/Users/user_1/pact/docs/review_logs/m1e-final-20261127T002431Z/representative-artifacts/robustness/benign_lidar_dropout_961_manifest.json",
+      "table_rows": {
+        "acquisition": 600,
+        "observations": 120,
+        "operational": 119,
+        "truth": 120
+      }
+    },
+    {
+      "source_kind": "reused_representative_and_robustness",
+      "episode_id": "3fc7c5bcf62f-6fdbfa332cdc-s00000962",
+      "status": "passed",
+      "semantic_validation": {
+        "causal_checks_passed": true,
+        "command_intervals_checked": 20,
+        "freshness_states_checked": 105,
+        "lidar_acquisition_scans": 11,
+        "lidar_operational_scans": 21,
+        "observation_rows": 21,
+        "observation_timeline_complete": true,
+        "sensor_sequence_references": 148
+      },
+      "manifest": "/Users/user_1/pact/docs/review_logs/m1e-final-20261127T002431Z/representative-artifacts/robustness/essential_odometry_loss_962_manifest.json",
+      "table_rows": {
+        "acquisition": 105,
+        "observations": 21,
+        "operational": 20,
+        "truth": 21
+      }
+    },
+    {
+      "source_kind": "reused_representative_and_robustness",
+      "episode_id": "ce89c6de310b-79e9c72086ec-s00000964",
+      "status": "passed",
+      "semantic_validation": {
+        "causal_checks_passed": true,
+        "command_intervals_checked": 10,
+        "freshness_states_checked": 55,
+        "lidar_acquisition_scans": 6,
+        "lidar_operational_scans": 11,
+        "observation_rows": 11,
+        "observation_timeline_complete": true,
+        "sensor_sequence_references": 83
+      },
+      "manifest": "/Users/user_1/pact/docs/review_logs/m1e-final-20261127T002431Z/representative-artifacts/robustness/initialization_timeout_964_manifest.json",
+      "table_rows": {
+        "acquisition": 55,
+        "observations": 11,
+        "operational": 10,
+        "truth": 11
+      }
+    },
+    {
+      "source_kind": "reused_representative_and_robustness",
+      "episode_id": "bf7a326d62e3-1d5cf3eee840-s00000963",
+      "status": "passed",
+      "semantic_validation": {
+        "causal_checks_passed": true,
+        "command_intervals_checked": 113,
+        "freshness_states_checked": 570,
+        "lidar_acquisition_scans": 57,
+        "lidar_operational_scans": 114,
+        "observation_rows": 114,
+        "observation_timeline_complete": true,
+        "sensor_sequence_references": 1026
+      },
+      "manifest": "/Users/user_1/pact/docs/review_logs/m1e-final-20261127T002431Z/representative-artifacts/robustness/physical_nominal_mismatch_963_manifest.json",
+      "table_rows": {
+        "acquisition": 570,
+        "observations": 114,
+        "operational": 113,
+        "truth": 114
+      }
+    },
+    {
+      "source_kind": "reused_representative_and_robustness",
+      "episode_id": "ab4b3895376d-58ee130820fc-s00000960",
+      "status": "passed",
+      "semantic_validation": {
+        "causal_checks_passed": true,
+        "command_intervals_checked": 103,
+        "freshness_states_checked": 520,
+        "lidar_acquisition_scans": 52,
+        "lidar_operational_scans": 104,
+        "observation_rows": 104,
+        "observation_timeline_complete": true,
+        "sensor_sequence_references": 930
+      },
+      "manifest": "/Users/user_1/pact/docs/review_logs/m1e-final-20261127T002431Z/representative-artifacts/robustness/startup_gnss_200ms_latency_960_manifest.json",
+      "table_rows": {
+        "acquisition": 520,
+        "observations": 104,
+        "operational": 103,
+        "truth": 104
+      }
+    }
+  ]
+}

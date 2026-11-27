@@ -1,0 +1,221 @@
+{
+  "episodes_validated": 10,
+  "float_comparison_tolerance": {
+    "absolute": 1e-12,
+    "relative": 1e-12
+  },
+  "results": [
+    {
+      "artifact_sha256": {
+        "/Users/user_1/pact/docs/review_logs/m1d-final-20261126T220053Z/cli-output/episode_straight_700.acquisition.csv": "f0b95b6810892d6a08a534a62cf8945c6893447e52c4ebaa8fa8b33e04c1192f",
+        "/Users/user_1/pact/docs/review_logs/m1d-final-20261126T220053Z/cli-output/episode_straight_700.acquisition.parquet": "f1d3fb798e8f76a5076c9aa2032b90f281f0fb4f6de0ac5a843a656e6b740d19",
+        "/Users/user_1/pact/docs/review_logs/m1d-final-20261126T220053Z/cli-output/episode_straight_700.csv": "df9617c5989f3a9dbe3465c1dd36fb5a5ecc739d37970528ecd9dfa789969c18",
+        "/Users/user_1/pact/docs/review_logs/m1d-final-20261126T220053Z/cli-output/episode_straight_700.observations.csv": "8b00d71a4f03f1eb4c8f564cebf40220f2056f0d87257feebc59f3729e3e517d",
+        "/Users/user_1/pact/docs/review_logs/m1d-final-20261126T220053Z/cli-output/episode_straight_700.observations.parquet": "305f995fd231b098c97972970dcd2b36e66b8dd85acb65e42c3b41b40452eafc",
+        "/Users/user_1/pact/docs/review_logs/m1d-final-20261126T220053Z/cli-output/episode_straight_700.operational.csv": "953324e4f191c5bb68743b71cf28269aee330d8fa8b1ab249cf77eb4735c7652",
+        "/Users/user_1/pact/docs/review_logs/m1d-final-20261126T220053Z/cli-output/episode_straight_700.operational.parquet": "1afbe837352119ab1d48340bd8225a0b75927fe4c9a8c9c815e6cd04f791aa9e",
+        "/Users/user_1/pact/docs/review_logs/m1d-final-20261126T220053Z/cli-output/episode_straight_700.parquet": "3cd1a1c65e58ed21d5628d38870935e80a1f12b572673253c513dae2350b7f71"
+      },
+      "episode_id": "5fc080f5694c-44bca4730847-s00000700",
+      "manifest": "/Users/user_1/pact/docs/review_logs/m1d-final-20261126T220053Z/cli-output/episode_straight_700_manifest.json",
+      "rows": {
+        "acquisition": 15,
+        "observations": 3,
+        "operational": 2,
+        "truth": 3
+      },
+      "status": "passed"
+    },
+    {
+      "artifact_sha256": {
+        "/Users/user_1/pact/docs/review_logs/m1d-final-20261126T220053Z/cli-output/episode_straight_701.acquisition.csv": "61e774fb58e54b75c8dc3a3e3acb3df8c06e0d40fbd1c029a1355c82b4eedb29",
+        "/Users/user_1/pact/docs/review_logs/m1d-final-20261126T220053Z/cli-output/episode_straight_701.acquisition.parquet": "f3933e873d2c5aaf46a3e86e8dd78c7be6fe0197648173dc382fd787385adf85",
+        "/Users/user_1/pact/docs/review_logs/m1d-final-20261126T220053Z/cli-output/episode_straight_701.csv": "a50a7517a786966090e91d13cb65b629b6b06dbeee06beb4352a8f544572b2e1",
+        "/Users/user_1/pact/docs/review_logs/m1d-final-20261126T220053Z/cli-output/episode_straight_701.observations.csv": "5e4d0df1a56712932f065d114eb31f696eadb610e406dfbe5a876ec29f7af8d8",
+        "/Users/user_1/pact/docs/review_logs/m1d-final-20261126T220053Z/cli-output/episode_straight_701.observations.parquet": "bd2cbcdea4019e52d36554ec77553fea8f308b35904fff8ea93b149995d8a578",
+        "/Users/user_1/pact/docs/review_logs/m1d-final-20261126T220053Z/cli-output/episode_straight_701.operational.csv": "0ba23bb28ce8c5c39081293c6a31ec9ee6f2dc984084a2c4403b1b5b429cbd7c",
+        "/Users/user_1/pact/docs/review_logs/m1d-final-20261126T220053Z/cli-output/episode_straight_701.operational.parquet": "2e8083e8d5bf3cca86ec0c6ba9773ef6bbd9f0f4e318592c490dbabd223d0532",
+        "/Users/user_1/pact/docs/review_logs/m1d-final-20261126T220053Z/cli-output/episode_straight_701.parquet": "721d5d2790235c3db72457a94b4b5c84416e99c01bddb0fcb8d31c04eb90fb08"
+      },
+      "episode_id": "2743cc4bb12c-a0631e55d1a0-s00000701",
+      "manifest": "/Users/user_1/pact/docs/review_logs/m1d-final-20261126T220053Z/cli-output/episode_straight_701_manifest.json",
+      "rows": {
+        "acquisition": 15,
+        "observations": 3,
+        "operational": 2,
+        "truth": 3
+      },
+      "status": "passed"
+    },
+    {
+      "artifact_sha256": {
+        "/Users/user_1/pact/docs/review_logs/m1d-final-20261126T220053Z/cli-output/episode_straight_702.acquisition.csv": "4f9604948c27e06bda14998d0fa9b9eeeeb12e20ba09ee73444ea8ee5251f56d",
+        "/Users/user_1/pact/docs/review_logs/m1d-final-20261126T220053Z/cli-output/episode_straight_702.acquisition.parquet": "5ea793f9e86f69cd50c59cb14a658e1fafb30936ffcfb28e65134a06704b7ae5",
+        "/Users/user_1/pact/docs/review_logs/m1d-final-20261126T220053Z/cli-output/episode_straight_702.csv": "0f8001f6230dbd5ace3b5e050b582c2f3a7757043e3e9f0edbae1a8305c5739b",
+        "/Users/user_1/pact/docs/review_logs/m1d-final-20261126T220053Z/cli-output/episode_straight_702.observations.csv": "e3e0fe4a9e7bdfb2962a31fc02f3fbac900e4488cdd62f0f68808476d58f0adc",
+        "/Users/user_1/pact/docs/review_logs/m1d-final-20261126T220053Z/cli-output/episode_straight_702.observations.parquet": "437edc0ff077937e7db7128e613d5b066f2e57fee9ddca946d3717f50e47f887",
+        "/Users/user_1/pact/docs/review_logs/m1d-final-20261126T220053Z/cli-output/episode_straight_702.operational.csv": "6d52e2924de6508c46dcbd3b32d3854dfe89af416fad2129e703ca8f9d8858e8",
+        "/Users/user_1/pact/docs/review_logs/m1d-final-20261126T220053Z/cli-output/episode_straight_702.operational.parquet": "21467ff6cc3514bd72680cba9de207be7805a50e9cec35dbaea3dd8e7cbf452f",
+        "/Users/user_1/pact/docs/review_logs/m1d-final-20261126T220053Z/cli-output/episode_straight_702.parquet": "4985243b860160b855a4458e561976d6ab3e19c2bba772bbfc82bc92422c09a6"
+      },
+      "episode_id": "81f73868d0d7-213d5883b1c5-s00000702",
+      "manifest": "/Users/user_1/pact/docs/review_logs/m1d-final-20261126T220053Z/cli-output/episode_straight_702_manifest.json",
+      "rows": {
+        "acquisition": 15,
+        "observations": 3,
+        "operational": 2,
+        "truth": 3
+      },
+      "status": "passed"
+    },
+    {
+      "artifact_sha256": {
+        "/Users/user_1/pact/docs/review_logs/m1d-final-20261126T220053Z/cli-output/episode_straight_703.acquisition.csv": "b3cc38d864cced91ab866e12c7682f65dbcba12e52a77f8300d1ceeebb8d8968",
+        "/Users/user_1/pact/docs/review_logs/m1d-final-20261126T220053Z/cli-output/episode_straight_703.acquisition.parquet": "1cba9f518f5e037fc73880fed9c50d944201d5f20f2d1177e0bb9fe85bd1bf34",
+        "/Users/user_1/pact/docs/review_logs/m1d-final-20261126T220053Z/cli-output/episode_straight_703.csv": "89f1cc92b7120f6ade3d8d7a8a6590e38bd13bcc9d47aa49532ed3fa076e397a",
+        "/Users/user_1/pact/docs/review_logs/m1d-final-20261126T220053Z/cli-output/episode_straight_703.observations.csv": "355115d9593a9087095d6318ed182ed64a75f259b2b71917ffe643ebca26cf95",
+        "/Users/user_1/pact/docs/review_logs/m1d-final-20261126T220053Z/cli-output/episode_straight_703.observations.parquet": "bd59a200a3a3ed246562e2b9d564c8ba8f292d4d64d08edd22931c26439f39d9",
+        "/Users/user_1/pact/docs/review_logs/m1d-final-20261126T220053Z/cli-output/episode_straight_703.operational.csv": "e9b7a47794498783c587ff25d7661ffa719c4f340b1bf53b817a68b146377ef3",
+        "/Users/user_1/pact/docs/review_logs/m1d-final-20261126T220053Z/cli-output/episode_straight_703.operational.parquet": "904e6f98f58169a9017d325d1eb0d5130b9ec69c91280fdfa20ecec9c1c25a14",
+        "/Users/user_1/pact/docs/review_logs/m1d-final-20261126T220053Z/cli-output/episode_straight_703.parquet": "9ef7204d2b07de5b19f0196b630ac2f17a6bcc6617cfe3d62c67a25bcf5ef4f8"
+      },
+      "episode_id": "ae15f66cef5b-f2394ba9da8e-s00000703",
+      "manifest": "/Users/user_1/pact/docs/review_logs/m1d-final-20261126T220053Z/cli-output/episode_straight_703_manifest.json",
+      "rows": {
+        "acquisition": 15,
+        "observations": 3,
+        "operational": 2,
+        "truth": 3
+      },
+      "status": "passed"
+    },
+    {
+      "artifact_sha256": {
+        "/Users/user_1/pact/docs/review_logs/m1d-final-20261126T220053Z/cli-output/episode_straight_704.acquisition.csv": "80b8190be733dcc48c84625db7b0e99a5e0b0dd71e4d7e72aa0f581d611493c4",
+        "/Users/user_1/pact/docs/review_logs/m1d-final-20261126T220053Z/cli-output/episode_straight_704.acquisition.parquet": "2c868da4993929015f4e681d1a9d9d356923f8f0a1a251199ac54463524394dc",
+        "/Users/user_1/pact/docs/review_logs/m1d-final-20261126T220053Z/cli-output/episode_straight_704.csv": "8cd060f2f1197cd52cd7a4afcbcc3b1f655d218c3d3d19d3577b2421ce17e127",
+        "/Users/user_1/pact/docs/review_logs/m1d-final-20261126T220053Z/cli-output/episode_straight_704.observations.csv": "00fd35631f2b7d6b5ffe1e721eeb6b2903efac4f1b5067a5e59a3449cc3dd962",
+        "/Users/user_1/pact/docs/review_logs/m1d-final-20261126T220053Z/cli-output/episode_straight_704.observations.parquet": "42f5b344250fc694fe54b285490dff737dc899603a52c84b0c787df47b027beb",
+        "/Users/user_1/pact/docs/review_logs/m1d-final-20261126T220053Z/cli-output/episode_straight_704.operational.csv": "b3569972943f8546c52bbad2cc3faef4abbd8d5a6f77a8d889a727cdf6373ed3",
+        "/Users/user_1/pact/docs/review_logs/m1d-final-20261126T220053Z/cli-output/episode_straight_704.operational.parquet": "0118991a46204d6fb55b18e9de2ba5e98cd915a6831f0a5bbf585d3e6ab0ac3b",
+        "/Users/user_1/pact/docs/review_logs/m1d-final-20261126T220053Z/cli-output/episode_straight_704.parquet": "b67a3f38135f87409ae8fb93e85da25d771eb02c5100909870bbd3bbd7d32474"
+      },
+      "episode_id": "183a74d21dab-2c26a412047e-s00000704",
+      "manifest": "/Users/user_1/pact/docs/review_logs/m1d-final-20261126T220053Z/cli-output/episode_straight_704_manifest.json",
+      "rows": {
+        "acquisition": 15,
+        "observations": 3,
+        "operational": 2,
+        "truth": 3
+      },
+      "status": "passed"
+    },
+    {
+      "artifact_sha256": {
+        "/Users/user_1/pact/docs/review_logs/m1d-final-20261126T220053Z/cli-output/episode_straight_705.acquisition.csv": "d334beb82ed619f73188cd40b232188c64d32f9031fc40d3b833a81d78d0a95b",
+        "/Users/user_1/pact/docs/review_logs/m1d-final-20261126T220053Z/cli-output/episode_straight_705.acquisition.parquet": "e5625542be8296a063395be73cb1b615f8105eeb65f790faf98d51536cf9fc27",
+        "/Users/user_1/pact/docs/review_logs/m1d-final-20261126T220053Z/cli-output/episode_straight_705.csv": "4c9bfa8c42fae2df6cee36d20438a5e8360f38a5939b24e75e1afa7f7af7a5cc",
+        "/Users/user_1/pact/docs/review_logs/m1d-final-20261126T220053Z/cli-output/episode_straight_705.observations.csv": "e19f3d4cf42b91248f578d046d03b9040992940576ea5a6e2a21c3f44c2dea64",
+        "/Users/user_1/pact/docs/review_logs/m1d-final-20261126T220053Z/cli-output/episode_straight_705.observations.parquet": "694ef72ee64b2e43ad96f8279c12fb6d95668b345fc991b9c403b22cf382ad1a",
+        "/Users/user_1/pact/docs/review_logs/m1d-final-20261126T220053Z/cli-output/episode_straight_705.operational.csv": "7aec62aaa7ccc18941de13bbf6823e89cb139b0ad346414128c76404b13f5593",
+        "/Users/user_1/pact/docs/review_logs/m1d-final-20261126T220053Z/cli-output/episode_straight_705.operational.parquet": "7da6dfc8e6ed965fc8a850dde893eee9276edb1914d99f4fb56c6301966fc9c0",
+        "/Users/user_1/pact/docs/review_logs/m1d-final-20261126T220053Z/cli-output/episode_straight_705.parquet": "9385915f47cb30d55bb44b5853cdae8f2d75e2e0f33ad1fe8eefde76f78276d1"
+      },
+      "episode_id": "749d73ab5f2d-b988935c167e-s00000705",
+      "manifest": "/Users/user_1/pact/docs/review_logs/m1d-final-20261126T220053Z/cli-output/episode_straight_705_manifest.json",
+      "rows": {
+        "acquisition": 15,
+        "observations": 3,
+        "operational": 2,
+        "truth": 3
+      },
+      "status": "passed"
+    },
+    {
+      "artifact_sha256": {
+        "/Users/user_1/pact/docs/review_logs/m1d-final-20261126T220053Z/cli-output/episode_straight_706.acquisition.csv": "79802eb9ec0314b947daee7751931fa19b7d51553e234da542d3c95b09472dab",
+        "/Users/user_1/pact/docs/review_logs/m1d-final-20261126T220053Z/cli-output/episode_straight_706.acquisition.parquet": "1fb34da9e68151744c957c580ba81fa6cd5afef0f0ada84cc30c1cc47e3332dd",
+        "/Users/user_1/pact/docs/review_logs/m1d-final-20261126T220053Z/cli-output/episode_straight_706.csv": "90b318daa1e6c90bed7fdb7081f7c9b3855cb4644e46c0bae1c6a5ad4a58e6d7",
+        "/Users/user_1/pact/docs/review_logs/m1d-final-20261126T220053Z/cli-output/episode_straight_706.observations.csv": "48f1060fe8ddc546e79fe2668555baff159c73b9987bce213a2c5f087efc4fb5",
+        "/Users/user_1/pact/docs/review_logs/m1d-final-20261126T220053Z/cli-output/episode_straight_706.observations.parquet": "b01e98b6a259cc8d33653ffc0062f4ea17efb1f779c9e19be6f7872642bc66eb",
+        "/Users/user_1/pact/docs/review_logs/m1d-final-20261126T220053Z/cli-output/episode_straight_706.operational.csv": "899ccab02deb919d2d249c6cd9da9bdf46ea87e09d8d54ba56b62dfe4d8d7cfa",
+        "/Users/user_1/pact/docs/review_logs/m1d-final-20261126T220053Z/cli-output/episode_straight_706.operational.parquet": "0a1293bb40ef18ed2d38f7bd5eb76f3ec31eda7afcd0c717ff8b5042ceceb77c",
+        "/Users/user_1/pact/docs/review_logs/m1d-final-20261126T220053Z/cli-output/episode_straight_706.parquet": "fb5a99a3eb3638b830f04eb7ad87e8e7254f19969bafbceb572a1435463b2a76"
+      },
+      "episode_id": "6da62be26934-6afa40d6a411-s00000706",
+      "manifest": "/Users/user_1/pact/docs/review_logs/m1d-final-20261126T220053Z/cli-output/episode_straight_706_manifest.json",
+      "rows": {
+        "acquisition": 15,
+        "observations": 3,
+        "operational": 2,
+        "truth": 3
+      },
+      "status": "passed"
+    },
+    {
+      "artifact_sha256": {
+        "/Users/user_1/pact/docs/review_logs/m1d-final-20261126T220053Z/cli-output/episode_straight_707.acquisition.csv": "e38caa9f24e778d141d5cc116a88866bad3bc1f04736dbc42c79d017262959a0",
+        "/Users/user_1/pact/docs/review_logs/m1d-final-20261126T220053Z/cli-output/episode_straight_707.acquisition.parquet": "156645d732f5875e1a27461aaec0d8d1266be8a7ff69e6a4c4ab1840be20cbe2",
+        "/Users/user_1/pact/docs/review_logs/m1d-final-20261126T220053Z/cli-output/episode_straight_707.csv": "2748e005bcf6d6a589f1506732b826f9292fca5f4f3e6e5d4c410ac772c2be99",
+        "/Users/user_1/pact/docs/review_logs/m1d-final-20261126T220053Z/cli-output/episode_straight_707.observations.csv": "eaef07006cef0c98b0519101b740c0fe68c555c41a09a4583a337c0f12b34428",
+        "/Users/user_1/pact/docs/review_logs/m1d-final-20261126T220053Z/cli-output/episode_straight_707.observations.parquet": "67ccba598a8274ce007666d7fd4ed3f5ef68eb596be740763874673de69f3dc4",
+        "/Users/user_1/pact/docs/review_logs/m1d-final-20261126T220053Z/cli-output/episode_straight_707.operational.csv": "16ac0bd5f643718368cf34b59b414521221bf05eae8ae30a78a941efe62dd1d8",
+        "/Users/user_1/pact/docs/review_logs/m1d-final-20261126T220053Z/cli-output/episode_straight_707.operational.parquet": "4fe10e77df82a1365b2c227833cf3790bab257285cdc6ade614619037f4f4331",
+        "/Users/user_1/pact/docs/review_logs/m1d-final-20261126T220053Z/cli-output/episode_straight_707.parquet": "f01ceb0eb5b2f25b765aa88bcbf40e665b48b18794bac0893005aa32364931df"
+      },
+      "episode_id": "74ccf80a4532-944a13bdea8e-s00000707",
+      "manifest": "/Users/user_1/pact/docs/review_logs/m1d-final-20261126T220053Z/cli-output/episode_straight_707_manifest.json",
+      "rows": {
+        "acquisition": 15,
+        "observations": 3,
+        "operational": 2,
+        "truth": 3
+      },
+      "status": "passed"
+    },
+    {
+      "artifact_sha256": {
+        "/Users/user_1/pact/docs/review_logs/m1d-final-20261126T220053Z/cli-output/episode_straight_708.acquisition.csv": "fa97272fd299fbd0c82605f818558d7951ece2718b7ee35d969842e23e8a35a8",
+        "/Users/user_1/pact/docs/review_logs/m1d-final-20261126T220053Z/cli-output/episode_straight_708.acquisition.parquet": "9c6b44acd2ace4bc446c1ef859b063745fbf32c8e7eae237f46d83d7474bcf66",
+        "/Users/user_1/pact/docs/review_logs/m1d-final-20261126T220053Z/cli-output/episode_straight_708.csv": "4e94ea0079beb020a8a3ca6b74dceb4768cd6115db5a17c094ce9ee20f4f8b2b",
+        "/Users/user_1/pact/docs/review_logs/m1d-final-20261126T220053Z/cli-output/episode_straight_708.observations.csv": "b3f28f064ed40a6dc026954b032be0e45fdd710c97448aac80b98de690b1ff3e",
+        "/Users/user_1/pact/docs/review_logs/m1d-final-20261126T220053Z/cli-output/episode_straight_708.observations.parquet": "954165e7845d070310a0c69d78009a1603be0112cabbf0081c055d3450db3fab",
+        "/Users/user_1/pact/docs/review_logs/m1d-final-20261126T220053Z/cli-output/episode_straight_708.operational.csv": "4f32e33b35c508ad64936f30a768f014702a1897fd3f420660270c9bf30b2aff",
+        "/Users/user_1/pact/docs/review_logs/m1d-final-20261126T220053Z/cli-output/episode_straight_708.operational.parquet": "6c39368c24a2d4facdeeec9f598e7c39408b39663b70b977c79f46c0a9440f22",
+        "/Users/user_1/pact/docs/review_logs/m1d-final-20261126T220053Z/cli-output/episode_straight_708.parquet": "f56bdf855b7b38095a9edac83dfc20ce2cc553c33cafdf2c0fce1f6c51d7e712"
+      },
+      "episode_id": "dcb818d8b998-c2587f03aa33-s00000708",
+      "manifest": "/Users/user_1/pact/docs/review_logs/m1d-final-20261126T220053Z/cli-output/episode_straight_708_manifest.json",
+      "rows": {
+        "acquisition": 15,
+        "observations": 3,
+        "operational": 2,
+        "truth": 3
+      },
+      "status": "passed"
+    },
+    {
+      "artifact_sha256": {
+        "/Users/user_1/pact/docs/review_logs/m1d-final-20261126T220053Z/cli-output/episode_straight_709.acquisition.csv": "e4ec4bb19fd6053f6a81918f6deb282e2f5fff8e1d97e0bf31a57301f596acbf",
+        "/Users/user_1/pact/docs/review_logs/m1d-final-20261126T220053Z/cli-output/episode_straight_709.acquisition.parquet": "1611dd991bfe73aa70ac5c4c411412e4a016822d8cb0617674c7529f527c7191",
+        "/Users/user_1/pact/docs/review_logs/m1d-final-20261126T220053Z/cli-output/episode_straight_709.csv": "39a51ab232feb05026046e3f546ed06a064b35d8569f0453a42fd1f26ea988a0",
+        "/Users/user_1/pact/docs/review_logs/m1d-final-20261126T220053Z/cli-output/episode_straight_709.observations.csv": "15f5c15d86fc3da5889b0066dce7959687e7fc4d6532ba6510e182a0b128535a",
+        "/Users/user_1/pact/docs/review_logs/m1d-final-20261126T220053Z/cli-output/episode_straight_709.observations.parquet": "e8b6624652a787ba7ea889ea427e36d10daf7cfbd18c0eaccd533d0a0be6ab5f",
+        "/Users/user_1/pact/docs/review_logs/m1d-final-20261126T220053Z/cli-output/episode_straight_709.operational.csv": "fd4801eb6b9d4d8b77703c560537808a4fd46a5fbf2a1b6b4d6ca20817fd0233",
+        "/Users/user_1/pact/docs/review_logs/m1d-final-20261126T220053Z/cli-output/episode_straight_709.operational.parquet": "f00e85305c340c28063b638adfe6586a86de7ab4e7e5a6498726572ff9e7ca7c",
+        "/Users/user_1/pact/docs/review_logs/m1d-final-20261126T220053Z/cli-output/episode_straight_709.parquet": "e9ba461362f6e70b1628b2d2597183673034ec407a53e750ae242b220ea5eb31"
+      },
+      "episode_id": "b0f1d10ae03a-5b9be6a1345b-s00000709",
+      "manifest": "/Users/user_1/pact/docs/review_logs/m1d-final-20261126T220053Z/cli-output/episode_straight_709_manifest.json",
+      "rows": {
+        "acquisition": 15,
+        "observations": 3,
+        "operational": 2,
+        "truth": 3
+      },
+      "status": "passed"
+    }
+  ],
+  "schema_version": "m1d-parquet-validation/v1",
+  "status": "passed"
+}

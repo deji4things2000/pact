@@ -9,6 +9,13 @@ class Rectangle:
     xmax: float
     ymax: float
 
+    def __post_init__(self) -> None:
+        values = (self.xmin, self.ymin, self.xmax, self.ymax)
+        if not all(math.isfinite(float(value)) for value in values):
+            raise ValueError("rectangle bounds must be finite")
+        if self.xmax <= self.xmin or self.ymax <= self.ymin:
+            raise ValueError("rectangle bounds must have positive area")
+
 
 @dataclass(frozen=True)
 class Map2D:
@@ -17,6 +24,13 @@ class Map2D:
     xmax: float = 20.0
     ymax: float = 20.0
     obstacles: tuple[Rectangle, ...] = ()
+
+    def __post_init__(self) -> None:
+        values = (self.xmin, self.ymin, self.xmax, self.ymax)
+        if not all(math.isfinite(float(value)) for value in values):
+            raise ValueError("map bounds must be finite")
+        if self.xmax <= self.xmin or self.ymax <= self.ymin:
+            raise ValueError("map bounds must have positive area")
 
     def contains_boundary(self, x: float, y: float) -> bool:
         return not (self.xmin <= x <= self.xmax and self.ymin <= y <= self.ymax)

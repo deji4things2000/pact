@@ -1,14 +1,29 @@
 gnss:
   rate_hz: 10
   noise_std_m: 0.03
+  bias_m: 0.0
+  dropout_probability: 0.0
 imu:
   rate_hz: 20
   yaw_rate_noise_std_rad_s: 0.01
   accel_noise_std_m_s2: 0.05
+  yaw_rate_bias_rad_s: 0.0
+  accel_bias_m_s2: 0.0
+  dropout_probability: 0.0
 odometry:
   rate_hz: 20
   speed_noise_std_m_s: 0.02
+  speed_bias_m_s: 0.0
+  steering_noise_std_rad: 0.0
+  dropout_probability: 0.0
 lidar:
   rate_hz: 10
   rays: 36
   max_range_m: 8.0
+  noise_std_m: 0.02
+  dropout_probability: 0.0
+steering_feedback:
+  rate_hz: 20
+  noise_std_rad: 0.0
+  bias_rad: 0.0
+  dropout_probability: 0.0

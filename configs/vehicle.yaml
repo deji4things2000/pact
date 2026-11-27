@@ -7,3 +7,6 @@ max_accel_m_s2: 1.0
 max_braking_m_s2: 2.0
 length_m: 0.42
 width_m: 0.30
+rear_overhang_m: 0.08
+front_overhang_m: 0.08
+actuator_tau_s: 0.10

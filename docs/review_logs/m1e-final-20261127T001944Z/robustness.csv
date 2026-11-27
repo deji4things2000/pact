@@ -1,0 +1,5 @@
+case,passed,terminal_reason,metric_a,metric_b
+physical_mismatch_and_bounds,True,timeout,0.10000000000000009,0.0
+gnss_latency_startup_recovery,True,timeout,0.5,0.04499996819976072
+permanent_initial_gnss_dropout,True,initialization_timeout,0.5,0.0
+nonintegral_horizon_rejected,True,expected ValueError,0.075,nan

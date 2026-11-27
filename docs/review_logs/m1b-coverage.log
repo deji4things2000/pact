@@ -1,0 +1,37 @@
+......................                                                   [100%]
+================================ tests coverage ================================
+_______________ coverage: platform darwin, python 3.12.2-final-0 _______________
+
+Name                                                         Stmts   Miss  Cover   Missing
+------------------------------------------------------------------------------------------
+src/secure_robot_navigation/__init__.py                          1      0   100%
+src/secure_robot_navigation/__main__.py                          2      2     0%   1-3
+src/secure_robot_navigation/cli.py                             131    105    20%   38-55, 59-88, 92-130, 134-138, 142-167, 171-192, 196-201, 205
+src/secure_robot_navigation/config.py                           12      2    83%   10, 14
+src/secure_robot_navigation/cybersecurity/__init__.py            0      0   100%
+src/secure_robot_navigation/data/__init__.py                     0      0   100%
+src/secure_robot_navigation/estimation/__init__.py               0      0   100%
+src/secure_robot_navigation/estimation/nominal.py               23      0   100%
+src/secure_robot_navigation/evaluation/__init__.py               0      0   100%
+src/secure_robot_navigation/experiments/__init__.py              0      0   100%
+src/secure_robot_navigation/models/__init__.py                   0      0   100%
+src/secure_robot_navigation/physics/__init__.py                  0      0   100%
+src/secure_robot_navigation/planning/__init__.py                 0      0   100%
+src/secure_robot_navigation/safety/__init__.py                   0      0   100%
+src/secure_robot_navigation/simulation/__init__.py               0      0   100%
+src/secure_robot_navigation/simulation/ackermann.py             96      8    92%   57, 59, 61, 63, 65, 67, 71, 76
+src/secure_robot_navigation/simulation/collision.py             71     16    77%   20, 60, 81-86, 89, 93-104
+src/secure_robot_navigation/simulation/environment.py           50      8    84%   25, 29, 35-48
+src/secure_robot_navigation/simulation/obstacles.py              3      3     0%   1-5
+src/secure_robot_navigation/simulation/runner.py               156      5    97%   114, 116, 313, 315-316
+src/secure_robot_navigation/simulation/scenario.py              53     21    60%   18-29, 64-67, 96-106
+src/secure_robot_navigation/simulation/sensors/__init__.py       0      0   100%
+src/secure_robot_navigation/simulation/sensors/actuator.py       7      7     0%   1-9
+src/secure_robot_navigation/simulation/sensors/base.py           6      6     0%   1-8
+src/secure_robot_navigation/simulation/sensors/gnss.py           8      0   100%
+src/secure_robot_navigation/simulation/sensors/imu.py            9      1    89%   20
+src/secure_robot_navigation/simulation/sensors/lidar.py         11     11     0%   1-23
+src/secure_robot_navigation/simulation/sensors/odometry.py       8      8     0%   1-19
+src/secure_robot_navigation/simulation/tracking.py              32      2    94%   20, 25
+------------------------------------------------------------------------------------------
+TOTAL                                                          679    205    70%

@@ -1,0 +1,212 @@
+$ /opt/anaconda3/bin/python -m pytest --cov=secure_robot_navigation.simulation --cov=secure_robot_navigation.estimation.nominal --cov-report=term-missing --cov-report=xml:/Users/user_1/pact/docs/review_logs/m1d-final-20261126T215107Z/coverage.xml --cov-report=html:/Users/user_1/pact/docs/review_logs/m1d-final-20261126T215107Z/coverage-html --cov-fail-under=85
+F....................................................................... [ 57%]
+....F.................................................                   [100%]
+=================================== FAILURES ===================================
+____________________ test_csv_parquet_observational_exports ____________________
+
+self = ExtensionBlock: slice(42, 43, 1), 1 x 21, dtype: Int64
+value = '<missing>', limit = None, inplace = False, downcast = None
+using_cow = False
+
+    def fillna(
+        self,
+        value,
+        limit: int | None = None,
+        inplace: bool = False,
+        downcast=None,
+        using_cow: bool = False,
+    ) -> list[Block]:
+        if isinstance(self.dtype, IntervalDtype):
+            # Block.fillna handles coercion (test_fillna_interval)
+            return super().fillna(
+                value=value,
+                limit=limit,
+                inplace=inplace,
+                downcast=downcast,
+                using_cow=using_cow,
+            )
+        if using_cow and self._can_hold_na and not self.values._hasna:
+            refs = self.refs
+            new_values = self.values
+        else:
+            copy, refs = self._get_refs_and_copy(using_cow, inplace)
+    
+            try:
+>               new_values = self.values.fillna(
+                    value=value, method=None, limit=limit, copy=copy
+                )
+
+/opt/anaconda3/lib/python3.12/site-packages/pandas/core/internals/blocks.py:2002: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+/opt/anaconda3/lib/python3.12/site-packages/pandas/core/arrays/masked.py:244: in fillna
+    new_values[mask] = value
+    ^^^^^^^^^^^^^^^^
+/opt/anaconda3/lib/python3.12/site-packages/pandas/core/arrays/masked.py:292: in __setitem__
+    value = self._validate_setitem_value(value)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <IntegerArray>
+[   1, <NA>,    3, <NA>,    5, <NA>,    7, <NA>,    9, <NA>,   11, <NA>,   13,
+ <NA>,   15, <NA>,   17, <NA>,   19, <NA>,   21]
+Length: 21, dtype: Int64
+value = '<missing>'
+
+    def _validate_setitem_value(self, value):
+        """
+        Check if we have a scalar that we can cast losslessly.
+    
+        Raises
+        ------
+        TypeError
+        """
+        kind = self.dtype.kind
+        # TODO: get this all from np_can_hold_element?
+        if kind == "b":
+            if lib.is_bool(value):
+                return value
+    
+        elif kind == "f":
+            if lib.is_integer(value) or lib.is_float(value):
+                return value
+    
+        else:
+            if lib.is_integer(value) or (lib.is_float(value) and value.is_integer()):
+                return value
+            # TODO: unsigned checks
+    
+        # Note: without the "str" here, the f-string rendering raises in
+        #  py38 builds.
+>       raise TypeError(f"Invalid value '{str(value)}' for dtype {self.dtype}")
+E       TypeError: Invalid value '<missing>' for dtype Int64
+
+/opt/anaconda3/lib/python3.12/site-packages/pandas/core/arrays/masked.py:283: TypeError
+
+During handling of the above exception, another exception occurred:
+
+tmp_path = PosixPath('/private/var/folders/4n/06mch31d0cbcd74b39xf1v300000gp/T/pytest-of-user/pytest-85/test_csv_parquet_observational0')
+
+    def test_csv_parquet_observational_exports(tmp_path):
+        params = load_vehicle("configs/vehicle.yaml")
+        sensors = load_yaml("configs/sensors.yaml")
+        result, truth = run_episode(
+            straight_scenario(42),
+            params,
+            42,
+            duration_s=1.0,
+            export_prefix=tmp_path / "episode",
+            sensor_config=sensors,
+        )
+        observations_csv = pd.read_csv(tmp_path / "episode.observations.csv")
+        observations_pq = pd.read_parquet(tmp_path / "episode.observations.parquet")
+        operational_csv = pd.read_csv(tmp_path / "episode.operational.csv")
+        operational_pq = pd.read_parquet(tmp_path / "episode.operational.parquet")
+        observations_csv = observations_csv.fillna("<missing>")
+>       observations_pq = observations_pq.fillna("<missing>")
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/integration/test_m1c_export.py:26: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+/opt/anaconda3/lib/python3.12/site-packages/pandas/core/generic.py:7297: in fillna
+    new_data = self._mgr.fillna(
+/opt/anaconda3/lib/python3.12/site-packages/pandas/core/internals/base.py:173: in fillna
+    return self.apply_with_block(
+/opt/anaconda3/lib/python3.12/site-packages/pandas/core/internals/managers.py:354: in apply
+    applied = getattr(b, f)(**kwargs)
+              ^^^^^^^^^^^^^^^^^^^^^^^
+/opt/anaconda3/lib/python3.12/site-packages/pandas/core/internals/blocks.py:2008: in fillna
+    new_values = self.values.fillna(value=value, method=None, limit=limit)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/opt/anaconda3/lib/python3.12/site-packages/pandas/core/arrays/masked.py:244: in fillna
+    new_values[mask] = value
+    ^^^^^^^^^^^^^^^^
+/opt/anaconda3/lib/python3.12/site-packages/pandas/core/arrays/masked.py:292: in __setitem__
+    value = self._validate_setitem_value(value)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <IntegerArray>
+[   1, <NA>,    3, <NA>,    5, <NA>,    7, <NA>,    9, <NA>,   11, <NA>,   13,
+ <NA>,   15, <NA>,   17, <NA>,   19, <NA>,   21]
+Length: 21, dtype: Int64
+value = '<missing>'
+
+    def _validate_setitem_value(self, value):
+        """
+        Check if we have a scalar that we can cast losslessly.
+    
+        Raises
+        ------
+        TypeError
+        """
+        kind = self.dtype.kind
+        # TODO: get this all from np_can_hold_element?
+        if kind == "b":
+            if lib.is_bool(value):
+                return value
+    
+        elif kind == "f":
+            if lib.is_integer(value) or lib.is_float(value):
+                return value
+    
+        else:
+            if lib.is_integer(value) or (lib.is_float(value) and value.is_integer()):
+                return value
+            # TODO: unsigned checks
+    
+        # Note: without the "str" here, the f-string rendering raises in
+        #  py38 builds.
+>       raise TypeError(f"Invalid value '{str(value)}' for dtype {self.dtype}")
+E       TypeError: Invalid value '<missing>' for dtype Int64
+
+/opt/anaconda3/lib/python3.12/site-packages/pandas/core/arrays/masked.py:283: TypeError
+______________________ test_reproducible_nominal_episode _______________________
+
+tmp_path = PosixPath('/private/var/folders/4n/06mch31d0cbcd74b39xf1v300000gp/T/pytest-of-user/pytest-85/test_reproducible_nominal_epis0')
+
+    def test_reproducible_nominal_episode(tmp_path):
+        params = VehicleParams()
+        first, frame1 = run_episode(
+            straight_scenario(42), params, 42, duration_s=5, export_prefix=tmp_path / "run"
+        )
+        second, frame2 = run_episode(straight_scenario(42), params, 42, duration_s=5)
+>       assert frame1.equals(frame2)
+E       assert False
+E        +  where False = equals(                              episode_id  ... terminal_reason\n0    6605d64f3b43-1649e9b108a8-s00000042  ...           ...8-s00000042  ...            None\n100  6605d64f3b43-1649e9b108a8-s00000042  ...         timeout\n\n[101 rows x 18 columns])
+E        +    where equals =                               episode_id  ... terminal_reason\n0    6605d64f3b43-1649e9b108a8-s00000042  ...           ...8-s00000042  ...            None\n100  6605d64f3b43-1649e9b108a8-s00000042  ...         timeout\n\n[101 rows x 18 columns].equals
+
+tests/integration/test_nominal_runner.py:12: AssertionError
+================================ tests coverage ================================
+_______________ coverage: platform darwin, python 3.12.2-final-0 _______________
+
+Name                                                         Stmts   Miss  Cover   Missing
+------------------------------------------------------------------------------------------
+src/secure_robot_navigation/estimation/nominal.py               87      3    97%   67, 81, 127
+src/secure_robot_navigation/simulation/__init__.py               0      0   100%
+src/secure_robot_navigation/simulation/ackermann.py            104     10    90%   65, 67, 69, 71, 73, 75, 79, 81, 84, 89
+src/secure_robot_navigation/simulation/collision.py             85     16    81%   22, 62, 83-88, 91, 95-106
+src/secure_robot_navigation/simulation/environment.py           62      8    87%   31, 43, 49-62
+src/secure_robot_navigation/simulation/fingerprint.py            5      0   100%
+src/secure_robot_navigation/simulation/obstacles.py              3      0   100%
+src/secure_robot_navigation/simulation/runner.py               338     20    94%   108, 112, 114, 138, 149, 156, 163, 165, 394, 490, 492, 494, 511-513, 582, 693, 695-696, 782
+src/secure_robot_navigation/simulation/scenario.py              88     10    89%   19, 21, 23, 141, 143, 146, 148, 153, 157, 161
+src/secure_robot_navigation/simulation/sensor_clock.py          56      7    88%   22, 24, 41, 58, 60, 78, 86
+src/secure_robot_navigation/simulation/sensor_messages.py      183     18    90%   117, 119, 151, 153, 164, 171, 178, 183-184, 225, 230, 233, 239, 241, 247, 253, 255, 257
+src/secure_robot_navigation/simulation/sensors/__init__.py       0      0   100%
+src/secure_robot_navigation/simulation/sensors/actuator.py       7      7     0%   1-9
+src/secure_robot_navigation/simulation/sensors/base.py           6      6     0%   1-8
+src/secure_robot_navigation/simulation/sensors/gnss.py           8      0   100%
+src/secure_robot_navigation/simulation/sensors/imu.py            9      0   100%
+src/secure_robot_navigation/simulation/sensors/lidar.py         11      0   100%
+src/secure_robot_navigation/simulation/sensors/odometry.py       8      0   100%
+src/secure_robot_navigation/simulation/tracking.py              83      7    92%   38, 40-41, 49, 78, 95, 138
+src/secure_robot_navigation/simulation/vehicle_config.py        23      1    96%   34
+------------------------------------------------------------------------------------------
+TOTAL                                                         1166    113    90%
+Coverage HTML written to dir /Users/user_1/pact/docs/review_logs/m1d-final-20261126T215107Z/coverage-html
+Coverage XML written to file /Users/user_1/pact/docs/review_logs/m1d-final-20261126T215107Z/coverage.xml
+Required test coverage of 85% reached. Total coverage: 90.31%
+=========================== short test summary info ============================
+FAILED tests/integration/test_m1c_export.py::test_csv_parquet_observational_exports
+FAILED tests/integration/test_nominal_runner.py::test_reproducible_nominal_episode
+2 failed, 124 passed in 14.73s

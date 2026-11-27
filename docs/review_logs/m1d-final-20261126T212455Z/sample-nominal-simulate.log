@@ -1,0 +1,22 @@
+$ /opt/anaconda3/bin/python -m secure_robot_navigation.cli simulate --config /Users/user_1/pact/docs/review_artifacts/sample_nominal_experiment.yaml --seed 42
+{
+  "episode_id": "6605d64f3b43-47c6710f7bb1-s00000042",
+  "map_id": "straight_corridor",
+  "seed": 42,
+  "collision": false,
+  "goal_reached": true,
+  "timeout": false,
+  "controlled_stop": false,
+  "steps": 187,
+  "final_distance_m": 0.18229161867862448,
+  "distance_traveled_m": 8.140796360609395,
+  "minimum_clearance_m": null,
+  "simulation_duration_s": 9.35,
+  "tracking_rmse_m": 0.2877416669695734,
+  "max_velocity_m_s": 1.0,
+  "max_steering_rad": 0.11766868230430935,
+  "max_steering_rate_rad_s": 1.0,
+  "max_acceleration_m_s2": 1.0000000000000002,
+  "max_braking_m_s2": 0.5186873259620284,
+  "terminal_reason": "goal"
+}

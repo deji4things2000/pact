@@ -1,0 +1,11 @@
+episode_id,lidar_acquisition_scans,lidar_operational_scans,observation_rows,observation_timeline_complete,sensor_sequence_references,freshness_states_checked,command_intervals_checked,causal_checks_passed
+5fc080f5694c-45a208e7d4de-s00000700,2,3,3,True,28,15,2,True
+2743cc4bb12c-27d986c043ea-s00000701,2,3,3,True,28,15,2,True
+81f73868d0d7-aefa044e5754-s00000702,2,3,3,True,28,15,2,True
+ae15f66cef5b-b2ba882d5ca8-s00000703,2,3,3,True,28,15,2,True
+183a74d21dab-a81387e350bd-s00000704,2,3,3,True,28,15,2,True
+749d73ab5f2d-1f1453d43bc8-s00000705,2,3,3,True,28,15,2,True
+6da62be26934-35009b236902-s00000706,2,3,3,True,28,15,2,True
+74ccf80a4532-b61aa11315e4-s00000707,2,3,3,True,28,15,2,True
+dcb818d8b998-b8e716536fdb-s00000708,2,3,3,True,28,15,2,True
+b0f1d10ae03a-85c2f516fb4d-s00000709,2,3,3,True,28,15,2,True

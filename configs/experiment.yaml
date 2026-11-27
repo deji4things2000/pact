@@ -4,5 +4,7 @@ episode_duration_s: 20.0
 goal_tolerance_m: 0.20
 output_dir: results
 vehicle: configs/vehicle.yaml
+nominal_vehicle: configs/nominal_vehicle.yaml
 sensors: configs/sensors.yaml
 attacks: configs/attacks.yaml
+scenario_family: straight
