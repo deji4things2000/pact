@@ -1,2 +1,0 @@
-$ /opt/anaconda3/bin/python -m ruff check src tests scripts
-All checks passed!

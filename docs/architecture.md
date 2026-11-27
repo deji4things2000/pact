@@ -1,5 +1,9 @@
 # Architecture
 
+Milestones 1A–1E are independently accepted for the simulation-only scope. This
+document describes the accepted nominal simulator; detector, attack, and advanced
+planning components remain outside the implementation.
+
 Milestone 1 is a local, deterministic nominal-vehicle simulation. YAML configuration selects a physical vehicle, an independent nominal controller
 model, sensor models, experiment settings, and output paths. At each simulation tick,
 `run_episode()` acquires scheduled immutable sensor messages, queues them by configured

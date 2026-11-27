@@ -1,2 +1,0 @@
-$ /opt/anaconda3/bin/python -m secure_robot_navigation.cli plot --config /var/folders/4n/06mch31d0cbcd74b39xf1v300000gp/T/m1d-release-sejxqq4p/experiment.yaml --episode-id 5fc080f5694c-f175d555791d-s00000700
-/var/folders/4n/06mch31d0cbcd74b39xf1v300000gp/T/m1d-release-sejxqq4p/cli-output/trajectory_5fc080f5694c-f175d555791d-s00000700.png

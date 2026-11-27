@@ -1,9 +1,0 @@
-{
-  "physical_max_acceleration_m_s2": 0.1,
-  "physical_max_braking_m_s2": 0.15,
-  "observed_max_acceleration_m_s2": 0.0,
-  "observed_max_braking_m_s2": 0.15000000000000013,
-  "steps": 4,
-  "terminal_reason": "timeout",
-  "duration_s": 0.2
-}

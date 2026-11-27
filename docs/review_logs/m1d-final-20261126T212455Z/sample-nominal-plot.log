@@ -1,2 +1,0 @@
-$ /opt/anaconda3/bin/python -m secure_robot_navigation.cli plot --config /Users/user_1/pact/docs/review_artifacts/sample_nominal_experiment.yaml --episode-id 6605d64f3b43-47c6710f7bb1-s00000042
-docs/review_artifacts/m1d-final-20261126T212455Z/nominal/trajectory_6605d64f3b43-47c6710f7bb1-s00000042.png

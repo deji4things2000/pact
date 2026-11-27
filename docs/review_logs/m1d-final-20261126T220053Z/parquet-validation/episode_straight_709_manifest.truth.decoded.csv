@@ -1,4 +1,0 @@
-episode_id,scenario_group,config_fingerprint,tick,scheduled,channel_sequence,freshness_age_s,timestamp_s,physical_time_s,dt_s,x_m,y_m,psi_rad,speed_m_s,actual_steering_rad,target_accel_m_s2,realized_accel_m_s2,terminal_reason
-b0f1d10ae03a-5b9be6a1345b-s00000709,b0f1d10ae03a,5b9be6a1345bb623bef48743a6b234de8a8abdf4ffd6c464cdc489a2e9baa3ce,0,True,0,0.0,0.0,0.0,0.05,0.0,0.0,0.0,0.0,0.0,0.0,0.0,
-b0f1d10ae03a-5b9be6a1345b-s00000709,b0f1d10ae03a,5b9be6a1345bb623bef48743a6b234de8a8abdf4ffd6c464cdc489a2e9baa3ce,1,False,1,0.0,0.05,0.05,0.05,0.0012499999999529457,8.401276180985762e-09,1.3442041889799583e-05,0.05,0.0027959374275434734,1.0,1.0,
-b0f1d10ae03a-5b9be6a1345b-s00000709,b0f1d10ae03a,5b9be6a1345bb623bef48743a6b234de8a8abdf4ffd6c464cdc489a2e9baa3ce,2,False,2,0.0,0.1,0.1,0.05,0.004999999995075932,1.838601761192486e-07,8.013603813195047e-05,0.1,0.004624084114878304,1.0,1.0,timeout

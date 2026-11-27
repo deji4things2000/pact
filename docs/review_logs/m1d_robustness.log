@@ -1,7 +1,0 @@
-case,result
-gnss_initial_all_dropout,controlled_stop=True,timeout=False,success=False,steps=0
-mismatch_wheelbase_0.286_tau_0.10,success=True,collision=False,timeout=False
-mismatch_wheelbase_0.260_tau_0.20,success=True,collision=False,timeout=False
-mismatch_wheelbase_0.286_tau_0.20,success=True,collision=False,timeout=False
-gnss_latency_stress,success=True,collision=False,timeout=False
-nonintegral_horizon,rejected=ValueError

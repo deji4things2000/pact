@@ -1,2 +1,0 @@
-REJECTED production_episode_validator: gnss receiver history has a duplicate, obsolete, or missing newly received sequence
-REJECTED standalone_parquet_validator: gnss receiver history has a duplicate, obsolete, or missing newly received sequence

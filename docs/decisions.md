@@ -91,9 +91,9 @@
   new `decoded_from_parquet` filenames make the source explicit.
 - Failed preflight logs and data are retained. The final gate reused the previously
   generated episode evidence to avoid repeating those seeds after the automation fix.
-- The exact expanded N01–N25 control list in the supplied M1E material was unavailable
-  as a standalone workspace file; do not treat the retained M1D matrix as proof that
-  every unavailable M1E-specific negative control was executed.
+- At the initial M1E gate, the expanded negative-control list was unavailable and was
+  not claimed as executed. The later acceptance-closure revision restored and ran the
+  complete E-N01–E-N25 matrix; its traceability evidence is in the external archive.
 
 ## Milestone 1E acceptance closure
 
@@ -111,3 +111,19 @@
 - When representative evidence is reused, the release gate rebases copied episode
   manifests to the copy and verifies each copied artifact digest before validation.
   Reused navigation seeds remain regression evidence, not fresh held-out results.
+
+## Milestone 1 accepted baseline and preservation
+
+- Independent technical acceptance of Milestones 1A–1E applies to the defined
+  simulation research scope only. It does not claim attack detection, trained models,
+  Hybrid A*, MPC, ROS 2 transfer, hardware testing, or real-world safety.
+- The accepted production source, configurations, and authoritative schema are
+  fingerprinted before and after repository cleanup. Cleanup is restricted to
+  documentation, archival placement, ignore rules, and generated historical evidence;
+  simulation and dataset runtime code remain unchanged.
+- Historical reviews, correction specifications, evidence, and datasets are archived
+  outside the repository only after file hashes, ZIP CRCs, archive membership, and
+  readability are checked. The archive is on the same local filesystem and is not an
+  independent backup.
+- The working baseline is not committed or tagged by this task. A proposed baseline
+  commit and tag are documented for explicit user authorization.

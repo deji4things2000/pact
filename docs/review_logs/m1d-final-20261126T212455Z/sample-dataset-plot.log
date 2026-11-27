@@ -1,2 +1,0 @@
-$ /opt/anaconda3/bin/python -m secure_robot_navigation.cli plot --config /Users/user_1/pact/docs/review_artifacts/sample_dataset_experiment.yaml --episode-id 662cf14aa136-1180849e35e1-s00000800
-docs/review_artifacts/m1d-final-20261126T212455Z/dataset/trajectory_662cf14aa136-1180849e35e1-s00000800.png

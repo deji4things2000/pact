@@ -1,8 +1,13 @@
 .venv/
+venv/
 __pycache__/
 *.py[cod]
 .pytest_cache/
 .ruff_cache/
+.coverage
+coverage.xml
+htmlcov/
+coverage-html/
 *.egg-info/
 build/
 dist/
@@ -14,6 +19,19 @@ results/*
 ros2_ws/build/
 ros2_ws/install/
 ros2_ws/log/
+# Local-only credentials
+.env
+.env.local
+# Operating system
+.DS_Store
+# Generated experiment outputs
+outputs/
+runs/
+docs/review_logs/
+docs/review_artifacts/
+docs/validation_reports/
+# Temporary archive staging
+archive_staging/
 !data/**/.gitkeep
 !checkpoints/.gitkeep
 !results/.gitkeep

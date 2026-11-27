@@ -132,11 +132,8 @@ decoded files are named `*.decoded_from_parquet.csv` and
 `*.decoded_from_parquet.jsonl` (legacy `*.decoded.*` names remain available). Footer
 reports include observed Arrow field types and Parquet row-group/column physical and
 logical types, compression, size, encoding, and available statistics. Negative controls
-include the retained M1D N01–N25 manifest/artifact matrix and M1E semantic controls,
-exercised against both validators. The exact expanded N01–N25 list described by the
-supplied M1E material was not present as a standalone workspace file and is not claimed
-as reproduced.
-
-The M1E report and evidence archive are
-`MILESTONE_1E_PARQUET_VALIDATION_REPORT.md` and
-`MILESTONE_1E_PARQUET_VALIDATION_EVIDENCE.zip`.
+include the retained M1D controls and the expanded E-N01–E-N25 matrix, exercised
+against both validators. The final M1E closure gate executed all 25 expanded cases and
+retained the actual traceability and mutation evidence. Historical reports and
+evidence packages are preserved outside the active repository; see
+[`docs/milestones/archive_inventory.md`](milestones/archive_inventory.md).

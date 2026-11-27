@@ -1,3 +1,0 @@
-episode_id,tick,command_issue_time_s,command_application_start_s,command_application_end_s,estimator_decision_time_s,message_ids_used,command_estimate_x_m,command_estimate_y_m,command_estimate_psi_rad,command_estimate_v_m_s,intended_accel_m_s2,intended_steering_rad
-6d888b1bff95-c86973ea8dd0-s00000073,0,0.0,0.0,0.05,0.0,"{""gnss"": 1, ""imu"": 1, ""lidar"": null, ""odometry"": 1, ""steering_feedback"": 1}",-0.005010500529376932,-0.031825240989262295,0.0,0.015433844470682166,1.0,-0.004334554674328595
-6d888b1bff95-c86973ea8dd0-s00000073,1,0.05,0.05,0.1,0.05,"{""gnss"": 1, ""imu"": 2, ""lidar"": null, ""odometry"": 2, ""steering_feedback"": 2}",-0.0029888083137559656,-0.03182541986316939,-0.00017695463755007523,0.056203298571451094,1.0,-0.004293226857340217

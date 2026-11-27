@@ -1,6 +1,0 @@
-$ /opt/anaconda3/bin/python -m secure_robot_navigation.cli split --config /Users/user_1/pact/docs/review_logs/m1e-closure/expanded-negative-matrix-final-check/split-path/E-N19/release.yaml
-return_code=2
-usage: python -m secure_robot_navigation.cli [-h]
-                                             {simulate,generate,split,train,evaluate,benchmark,plot}
-                                             ...
-python -m secure_robot_navigation.cli: error: Generated episode IDs contain duplicates

@@ -1,5 +1,0 @@
-$ /opt/anaconda3/bin/python -m secure_robot_navigation.cli generate --config /Users/user_1/pact/docs/review_artifacts/sample_dataset_experiment.yaml --episodes 10
-{
-  "episodes": 10,
-  "output": "docs/review_artifacts/m1d-final-20261126T212455Z/dataset/generation_manifest.json"
-}

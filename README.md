@@ -1,70 +1,147 @@
 # Secure Autonomous Robot Navigation
 
-Simulation-only research framework from `PROJECT_SPECIFICATION.md`.
+Simulation-only research software for studying secure motion planning of
+Ackermann-steered mobile robots. The research proposal includes attack detection
+and response, but this repository currently implements and validates the nominal
+simulation foundation only.
 
-## Quickstart
+## Status and scope
+
+Milestone 1 (1A–1E) has been accepted for its defined simulation scope following
+independent technical review. See
+[the acceptance record](docs/milestones/milestone_1_acceptance.md) and
+[baseline-preservation report](docs/milestones/milestone_1_baseline_preservation.md).
+Milestone 2 is planned, not implemented.
+
+The current implementation includes physical Ackermann dynamics with RK4
+integration, actuator and collision constraints, independent nominal controller
+parameters, causal sensor acquisition and delivery, observation-based nominal
+state estimation, pure-pursuit navigation, versioned dataset schemas, CSV/Parquet
+export, semantic validation, and scenario-group-isolated data splitting.
+
+It does **not** implement cyberattack injection, attack detection or model training,
+Hybrid A*, MPC, ROS 2/Gazebo integration, or hardware validation. No real-world
+safety or certification claim is made. See
+[the project specification](PROJECT_SPECIFICATION.md) for the approved research
+scope and limitations.
+
+## Repository structure
+
+```text
+.
+├── .github/                 CI and Copilot instructions
+├── .vscode/                 workspace settings, tasks, and launch configurations
+├── configs/                 physical, nominal, sensor, and experiment settings
+├── data/                    local split manifests and generated data
+├── docs/
+│   ├── milestones/          acceptance, preservation, and archive references
+│   ├── architecture.md
+│   ├── data_dictionary.md
+│   ├── decisions.md
+│   ├── experiment_protocol.md
+│   └── progress.md
+├── results/                 local simulation outputs
+├── schemas/                 authoritative typed dataset schema
+├── scripts/                 validation and release automation
+├── src/secure_robot_navigation/
+│   ├── estimation/           nominal observation-based estimator
+│   └── simulation/           dynamics, sensors, scenarios, and runner
+└── tests/                    unit and integration regression tests
+```
+
+Generated datasets, results, release logs, caches, and local environments are not
+source-controlled. The historical Milestone 1 reports and evidence are preserved
+outside the repository at:
+
+`/Users/user_1/research_archive/pact/milestone_1/20261126T195714-0500/`
+
+See [the archive inventory reference](docs/milestones/archive_inventory.md).
+The archive is on the same local filesystem, so it is not an independent backup.
+
+## Environment and installation
+
+The accepted baseline was exercised with Python 3.12.2 on macOS 26.4.1 (x86_64).
+Core dependencies are NumPy, SciPy, Pandas, PyArrow, Matplotlib, and PyYAML.
+Development dependencies include pytest, pytest-cov, and Ruff. Exact observed
+versions and Git/source identities are recorded in the acceptance document.
 
 ```bash
-python3 -m venv .venv
+python3.12 -m venv .venv
 source .venv/bin/activate
 python -m pip install --upgrade pip
 python -m pip install -e '.[dev]'
-python -m pytest -q
-python -m secure_robot_navigation.cli --help
-python -m secure_robot_navigation.cli simulate --config configs/experiment.yaml --seed 42
-python -m secure_robot_navigation.cli generate --config configs/experiment.yaml --episodes 20
-python -m secure_robot_navigation.cli split --config configs/experiment.yaml
-python -m secure_robot_navigation.cli train --model A --config configs/training.yaml
-python -m secure_robot_navigation.cli train --model B --config configs/training.yaml
-python -m secure_robot_navigation.cli evaluate --config configs/experiment.yaml
-python -m secure_robot_navigation.cli benchmark --config configs/experiment.yaml
-python -m secure_robot_navigation.cli plot --config configs/experiment.yaml
 ```
 
-Milestone 1D corrective implementation: nominal dynamics and geometry, actuator
-behavior, observation-based estimator, scenario families, episode data separation,
-and metrics are implemented. Independent technical review is still required.
-`train`, `evaluate`, and `benchmark` remain unsupported and return exit status 2.
+## Simulation and datasets
 
-## Milestone 1C
+Use the experiment configuration to run the nominal seed-42 episode:
 
-Sensor samples use exact tick scheduling, the nominal estimator consumes observations
-only, and pure pursuit uses cumulative-arc-length reference projection. The
-`ideal-state-diagnostic` controller mode is available for isolated tracking tests;
-the default `operational` mode uses estimated state. Milestone 2 is not implemented.
+```bash
+python -m secure_robot_navigation.cli simulate \
+  --config configs/experiment.yaml --seed 42
+```
 
-## Milestone 1D
+Generate episodes and assign complete scenario groups to data partitions:
 
-Milestone 1D is a release-correction gate. Physical and nominal vehicle parameters
-are isolated, horizons are integral multiples of the timestep, actuators use a single
-rate constraint, observations are delivered causally, and exports include separate
-truth/acquisition/operational schemas. The M1D review is for independent approval;
-Milestone 2 is blocked.
+```bash
+python -m secure_robot_navigation.cli generate \
+  --config configs/experiment.yaml --episodes 20
+python -m secure_robot_navigation.cli split \
+  --config configs/experiment.yaml
+```
 
-The physical plant configuration is `configs/vehicle.yaml`; controller and estimator
-parameters are independently loaded from `configs/nominal_vehicle.yaml`. Sensor
-messages are acquired at t=0 and on scheduled ticks, then delivered by arrival time.
-Operational commands use only measurements available at their decision timestamp.
-`scripts/release_check.py` runs the repeatable release gates; its outputs use isolated
-temporary directories and retain logs under `docs/review_logs/`.
+Choose a fresh output directory when repeating dataset generation; the exporter
+intentionally refuses to overwrite existing episode artifacts. Plot one exact
+generated episode by its manifest episode ID:
 
-No physical robot or external network attack is used. The nominal simulator is implemented first; detector, estimation, and planning modules are documented as scaffolds until validated.
+```bash
+python -m secure_robot_navigation.cli plot \
+  --config configs/experiment.yaml --episode-id <episode_id>
+```
 
-## Milestone 1E status
+Validate CSV/Parquet artifacts and their manifest using the independent PyArrow
+validator:
 
-Milestone 1E is a semantic-validation and evidence correction pass. Shared runtime
-checks now validate LiDAR arrays, sensor sequence references, complete observation
-timelines, command intervals, and freshness-state consistency in both the production
-split validator and the independent PyArrow validator. `message_ids_used` is an
-operational audit identifier, and simulator-only receiver queue statuses are not
-approved model inputs. The final gate passed 155 tests, 88.49% combined simulation/
-estimator/semantic-validator line coverage, Ruff, and 66 positive/negative validator
-controls. Fresh seeds 900–909 completed 50/50 operational and 50/50 matched
-ideal-state-diagnostic episodes, without collisions or timeouts. Representative and
-robustness datasets and actual Parquet-footer evidence are in the M1E review package.
+```bash
+python scripts/validate_parquet_integrity.py \
+  --manifest results/<episode_id>_manifest.json \
+  --output-dir docs/review_logs/parquet-validation
+```
 
-Independent technical review remains required. The exact expanded N01–N25 matrix
-described in the supplied M1E material was not present as a standalone repository
-file; the evidence therefore includes the retained M1D N01–N25 controls plus the
-M1E-specific S01–S06 semantic controls, and does not claim that the missing matrix
-was reproduced exactly. Milestone 2 remains blocked.
+The validator checks exact artifact hashes, authoritative Arrow schemas, semantic
+consistency, and CSV/Parquet value parity. The runtime data contract is documented
+in [the data dictionary](docs/data_dictionary.md).
+
+## Tests and release gate
+
+Run the complete test suite, enforce the accepted simulation-core coverage
+threshold, and lint the implementation:
+
+```bash
+python -m pytest -q
+python -m pytest \
+  --cov=secure_robot_navigation.simulation \
+  --cov=secure_robot_navigation.estimation.nominal \
+  --cov-fail-under=85 \
+  -q
+python -m ruff check src tests scripts
+```
+
+Run the complete release gate:
+
+```bash
+python scripts/release_check.py
+```
+
+The default release-gate path generates fresh representative and robustness
+evidence; it does not depend on archived historical outputs. Logs and generated
+evidence are written under the ignored `docs/review_logs/` directory. A specific
+existing evidence set can be reused only when explicitly passed with
+`--reuse-evidence-dir`.
+
+## Future research
+
+The proposal roadmap describes later attack/data, detector, trust-aware planning,
+experimental, and ROS 2 transfer work. Those milestones require their own
+implementation, validation, and authorization. Do not interpret the accepted
+Milestone 1 baseline as evidence for those unimplemented capabilities.
