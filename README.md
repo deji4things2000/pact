@@ -96,7 +96,8 @@ generated episode by its manifest episode ID:
 
 ```bash
 python -m secure_robot_navigation.cli plot \
-  --config configs/experiment.yaml --episode-id <episode_id>
+  --config configs/experiment.yaml \
+  --episode-id 6605d64f3b43-5466054121da-s00000042
 ```
 
 Validate CSV/Parquet artifacts and their manifest using the independent PyArrow
@@ -104,7 +105,7 @@ validator:
 
 ```bash
 python scripts/validate_parquet_integrity.py \
-  --manifest results/<episode_id>_manifest.json \
+  --manifest results/episode_straight_42_manifest.json \
   --output-dir docs/review_logs/parquet-validation
 ```
 
